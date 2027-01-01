@@ -1,0 +1,42 @@
+# Cloudflare Pages — HTTP headers
+# File này được copy nguyên vào site/.vitepress/dist/ khi build
+# Tài liệu: https://developers.cloudflare.com/pages/configuration/headers/
+
+# Service Worker: không cache để trình duyệt luôn lấy bản mới nhất
+/sw.js
+  Cache-Control: no-cache, no-store, must-revalidate
+
+# Web App Manifest
+/manifest.webmanifest
+  Content-Type: application/manifest+json
+  Cache-Control: public, max-age=3600
+
+# Ảnh minh họa: cache dài vì tên file chứa hash
+/figs/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/figs-vi/*
+  Cache-Control: public, max-age=31536000, immutable
+
+# Icon PWA
+/icons/*
+  Cache-Control: public, max-age=604800
+
+# Assets do Vite build (tên file đã có hash): cache vĩnh viễn
+/assets/*
+  Cache-Control: public, max-age=31536000, immutable
+
+# Trang HTML: không cache để luôn nhận bản deploy mới
+/*.html
+  Cache-Control: no-cache
+
+# Gốc và clean URL (không có .html)
+/
+  Cache-Control: no-cache
+
+# Security headers — áp dụng toàn bộ site
+/*
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=()

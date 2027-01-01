@@ -1,0 +1,6 @@
+# Cloudflare Pages — Redirects
+# Tài liệu: https://developers.cloudflare.com/pages/configuration/redirects/
+
+# Không cần redirect phức tạp vì VitePress cleanUrls=true đã tạo đúng cấu trúc thư mục.
+# Rule dưới đây chỉ dự phòng: nếu ai truy cập URL có .html thừa thì redirect về clean URL.
+/*.html //:splat 301
