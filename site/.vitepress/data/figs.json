@@ -1,0 +1,2920 @@
+{
+  "generatedAt": "2027-01-01T04:52:30.329Z",
+  "count": 112,
+  "byCode": {
+    "1.2": {
+      "id": "fig-1-2",
+      "code": "1.2",
+      "chapter": "ch01",
+      "pageUrl": "/ch01/chapter-intro",
+      "srcEn": "/figs/ch01/fig-1-2.png",
+      "srcVi": "/figs-vi/ch01/fig-1-2.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 1.2",
+      "captionVi": "Hình 1.2"
+    },
+    "1.4": {
+      "id": "fig-1-4",
+      "code": "1.4",
+      "chapter": "ch01",
+      "pageUrl": "/ch01/chapter-intro",
+      "srcEn": "/figs/ch01/fig-1-4.png",
+      "srcVi": "/figs-vi/ch01/fig-1-4.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 1.4",
+      "captionVi": "Hình 1.4"
+    },
+    "1.3": {
+      "id": "fig-1-3",
+      "code": "1.3",
+      "chapter": "ch01",
+      "pageUrl": "/ch01/chapter-intro",
+      "srcEn": "/figs/ch01/fig-1-3.png",
+      "srcVi": "/figs-vi/ch01/fig-1-3.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 1.3",
+      "captionVi": "Hình 1.3"
+    },
+    "1.5": {
+      "id": "fig-1-5",
+      "code": "1.5",
+      "chapter": "ch01",
+      "pageUrl": "/ch01/chapter-intro",
+      "srcEn": "/figs/ch01/fig-1-5.png",
+      "srcVi": "/figs-vi/ch01/fig-1-5.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 1.5",
+      "captionVi": "Hình 1.5"
+    },
+    "1.6": {
+      "id": "fig-1-6",
+      "code": "1.6",
+      "chapter": "ch01",
+      "pageUrl": "/ch01/chapter-intro",
+      "srcEn": "/figs/ch01/fig-1-6.png",
+      "srcVi": "/figs-vi/ch01/fig-1-6.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 1.6",
+      "captionVi": "Hình 1.6"
+    },
+    "1.7": {
+      "id": "fig-1-7",
+      "code": "1.7",
+      "chapter": "ch01",
+      "pageUrl": "/ch01/chapter-intro",
+      "srcEn": "/figs/ch01/fig-1-7.png",
+      "srcVi": "/figs-vi/ch01/fig-1-7.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 1.7",
+      "captionVi": "Hình 1.7"
+    },
+    "1.8": {
+      "id": "fig-1-8",
+      "code": "1.8",
+      "chapter": "ch01",
+      "pageUrl": "/ch01/knowledge-rich-design",
+      "srcEn": "/figs/ch01/fig-1-8.png",
+      "srcVi": "/figs-vi/ch01/fig-1-8.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 1.8",
+      "captionVi": "Hình 1.8"
+    },
+    "1.9": {
+      "id": "fig-1-9",
+      "code": "1.9",
+      "chapter": "ch01",
+      "pageUrl": "/ch01/knowledge-rich-design",
+      "srcEn": "/figs/ch01/fig-1-9.png",
+      "srcVi": "/figs-vi/ch01/fig-1-9.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 1.9",
+      "captionVi": "Hình 1.9"
+    },
+    "2.5": {
+      "id": "fig-2-5",
+      "code": "2.5",
+      "chapter": "ch02",
+      "pageUrl": "/ch02/explanatory-models",
+      "srcEn": "/figs/ch02/fig-2-5.png",
+      "srcVi": "/figs-vi/ch02/fig-2-5.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 2.5 An explanatory model for a shipping route",
+      "captionVi": "Hình 2.5 Một mô hình giải thích cho hành trình vận tải"
+    },
+    "2.4": {
+      "id": "fig-2-4",
+      "code": "2.4",
+      "chapter": "ch02",
+      "pageUrl": "/ch02/explanatory-models",
+      "srcEn": "/figs/ch02/fig-2-4.png",
+      "srcVi": "/figs-vi/ch02/fig-2-4.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 2.4 A class diagram for a shipping route",
+      "captionVi": "Hình 2.4 Sơ đồ lớp cho một hành trình vận tải"
+    },
+    "2.1": {
+      "id": "fig-2-1",
+      "code": "2.1",
+      "chapter": "ch02",
+      "pageUrl": "/ch02/ubiquitous-language",
+      "srcEn": "/figs/ch02/fig-2-1.png",
+      "srcVi": "/figs-vi/ch02/fig-2-1.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 2.1",
+      "captionVi": "Hình 2.1"
+    },
+    "3.2": {
+      "id": "fig-3-2",
+      "code": "3.2",
+      "chapter": "ch03",
+      "pageUrl": "/ch03/modeling-paradigms-and-tool-support",
+      "srcEn": "/figs/ch03/fig-3-2.png",
+      "srcVi": "/figs-vi/ch03/fig-3-2.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 3.2 An explanatory diagram of buses and nets",
+      "captionVi": "Hình 3.2 Sơ đồ minh họa các bus và net"
+    },
+    "3.3": {
+      "id": "fig-3-3",
+      "code": "3.3",
+      "chapter": "ch03",
+      "pageUrl": "/ch03/modeling-paradigms-and-tool-support",
+      "srcEn": "/figs/ch03/fig-3-3.png",
+      "srcVi": "/figs-vi/ch03/fig-3-3.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 3.3 A class diagram oriented toward efficient assignment of layout rules",
+      "captionVi": "Hình 3.3 Sơ đồ lớp hướng đến việc gán quy tắc bố trí hiệu quả"
+    },
+    "4.1": {
+      "id": "fig-4-1",
+      "code": "4.1",
+      "chapter": "ch04",
+      "pageUrl": "/ch04/layered-architecture",
+      "srcEn": "/figs/ch04/fig-4-1.png",
+      "srcVi": "/figs-vi/ch04/fig-4-1.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 4.1 Objects carry out responsibilities consistent with their layer and are more coupled to other objects in their layer.",
+      "captionVi": "Hình 4.1 Các đối tượng thực hiện trách nhiệm phù hợp với lớp của chúng và được kết hợp chặt hơn với các đối tượng khác trong cùng lớp."
+    },
+    "5.2": {
+      "id": "fig-5-2",
+      "code": "5.2",
+      "chapter": "ch05",
+      "pageUrl": "/ch05/associations",
+      "srcEn": "/figs/ch05/fig-5-2.png",
+      "srcVi": "/figs-vi/ch05/fig-5-2.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 5.2 Constrained associations communicate more knowledge and are more practical designs.",
+      "captionVi": "Hình 5.2 Các association bị ràng buộc truyền đạt nhiều tri thức hơn và là những thiết kế thực tế hơn."
+    },
+    "5.1": {
+      "id": "fig-5-1",
+      "code": "5.1",
+      "chapter": "ch05",
+      "pageUrl": "/ch05/associations",
+      "srcEn": "/figs/ch05/fig-5-1.png",
+      "srcVi": "/figs-vi/ch05/fig-5-1.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 5.1 Some traversal directions reflect a natural bias in the domain.",
+      "captionVi": "Hình 5.1 Một số chiều duyệt phản ánh xu hướng tự nhiên trong domain."
+    },
+    "5.3": {
+      "id": "fig-5-3",
+      "code": "5.3",
+      "chapter": "ch05",
+      "pageUrl": "/ch05/associations",
+      "srcEn": "/figs/ch05/fig-5-3.png",
+      "srcVi": "/figs-vi/ch05/fig-5-3.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 5.3",
+      "captionVi": "Hình 5.3 Sơ đồ tài khoản môi giới"
+    },
+    "5.4": {
+      "id": "fig-5-4",
+      "code": "5.4",
+      "chapter": "ch05",
+      "pageUrl": "/ch05/associations",
+      "srcEn": "/figs/ch05/fig-5-4.png",
+      "srcVi": "/figs-vi/ch05/fig-5-4.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 5.4",
+      "captionVi": "Hình 5.4 Sơ đồ sau khi tinh chỉnh association"
+    },
+    "5.5": {
+      "id": "fig-5-5",
+      "code": "5.5",
+      "chapter": "ch05",
+      "pageUrl": "/ch05/entities-a-k-a-reference-objects",
+      "srcEn": "/figs/ch05/fig-5-5.png",
+      "srcVi": "/figs-vi/ch05/fig-5-5.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 5.5 Attributes associated with identity stay with the ENTITY.",
+      "captionVi": "Hình 5.5 Các thuộc tính liên quan đến danh tính ở lại với ENTITY."
+    },
+    "6.2": {
+      "id": "fig-6-2",
+      "code": "6.2",
+      "chapter": "ch06",
+      "pageUrl": "/ch06/aggregates",
+      "srcEn": "/figs/ch06/fig-6-2.png",
+      "srcVi": "/figs-vi/ch06/fig-6-2.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 6.2 Local versus global identity and object references",
+      "captionVi": "Hình 6.2 Danh tính cục bộ và toàn cục, và các tham chiếu đối tượng"
+    },
+    "6.3": {
+      "id": "fig-6-3",
+      "code": "6.3",
+      "chapter": "ch06",
+      "pageUrl": "/ch06/aggregates",
+      "srcEn": "/figs/ch06/fig-6-3.png",
+      "srcVi": "/figs-vi/ch06/fig-6-3.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 6.3 AGGREGATE invariants",
+      "captionVi": "Hình 6.3 Bất biến của AGGREGATE"
+    },
+    "6.11": {
+      "id": "fig-6-11",
+      "code": "6.11",
+      "chapter": "ch06",
+      "pageUrl": "/ch06/aggregates",
+      "srcEn": "/figs/ch06/fig-6-11.png",
+      "srcVi": "/figs-vi/ch06/fig-6-11.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 6.11 Price is copied into Line Item. AGGREGATE invariant can now be enforced.",
+      "captionVi": "Hình 6.11 Giá được sao chép vào Line Item. Bất biến AGGREGATE giờ có thể được thực thi."
+    },
+    "6.12": {
+      "id": "fig-6-12",
+      "code": "6.12",
+      "chapter": "ch06",
+      "pageUrl": "/ch06/factories",
+      "srcEn": "/figs/ch06/fig-6-12.png",
+      "srcVi": "/figs-vi/ch06/fig-6-12.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 6.12 Basic interactions with a FACTORY",
+      "captionVi": "Hình 6.12 Các tương tác cơ bản với một FACTORY"
+    },
+    "6.13": {
+      "id": "fig-6-13",
+      "code": "6.13",
+      "chapter": "ch06",
+      "pageUrl": "/ch06/factories",
+      "srcEn": "/figs/ch06/fig-6-13.png",
+      "srcVi": "/figs-vi/ch06/fig-6-13.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 6.13 A FACTORY METHOD encapsulates expansion of an AGGREGATE.",
+      "captionVi": "Hình 6.13 FACTORY METHOD đóng gói việc mở rộng một AGGREGATE."
+    },
+    "6.14": {
+      "id": "fig-6-14",
+      "code": "6.14",
+      "chapter": "ch06",
+      "pageUrl": "/ch06/factories",
+      "srcEn": "/figs/ch06/fig-6-14.png",
+      "srcVi": "/figs-vi/ch06/fig-6-14.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 6.14 A FACTORY METHOD spawns an ENTITY that is not part of the same AGGREGATE.",
+      "captionVi": "Hình 6.14 FACTORY METHOD sinh ra một ENTITY không thuộc cùng AGGREGATE."
+    },
+    "6.18": {
+      "id": "fig-6-18",
+      "code": "6.18",
+      "chapter": "ch06",
+      "pageUrl": "/ch06/repositories",
+      "srcEn": "/figs/ch06/fig-6-18.png",
+      "srcVi": "/figs-vi/ch06/fig-6-18.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 6.18 A REPOSITORY doing a search for a client",
+      "captionVi": "Hình 6.18 REPOSITORY thực hiện tìm kiếm cho client"
+    },
+    "6.20": {
+      "id": "fig-6-20",
+      "code": "6.20",
+      "chapter": "ch06",
+      "pageUrl": "/ch06/repositories",
+      "srcEn": "/figs/ch06/fig-6-20.png",
+      "srcVi": "/figs-vi/ch06/fig-6-20.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 6.20 A flexible, declarative SPECIFICATION of search criteria in a sophisticated REPOSITORY",
+      "captionVi": "Hình 6.20 Đặc tả tiêu chí tìm kiếm dạng khai báo linh hoạt trong một REPOSITORY phức tạp"
+    },
+    "6.19": {
+      "id": "fig-6-19",
+      "code": "6.19",
+      "chapter": "ch06",
+      "pageUrl": "/ch06/repositories",
+      "srcEn": "/figs/ch06/fig-6-19.png",
+      "srcVi": "/figs-vi/ch06/fig-6-19.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 6.19 Hard-coded queries in a simple REPOSITORY",
+      "captionVi": "Hình 6.19 Các truy vấn được viết cứng trong một REPOSITORY đơn giản"
+    },
+    "6.21": {
+      "id": "fig-6-21",
+      "code": "6.21",
+      "chapter": "ch06",
+      "pageUrl": "/ch06/repositories",
+      "srcEn": "/figs/ch06/fig-6-21.png",
+      "srcVi": "/figs-vi/ch06/fig-6-21.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 6.21 The REPOSITORY encapsulates the underlying data store.",
+      "captionVi": "Hình 6.21 REPOSITORY đóng gói kho dữ liệu nền tảng bên dưới."
+    },
+    "6.23": {
+      "id": "fig-6-23",
+      "code": "6.23",
+      "chapter": "ch06",
+      "pageUrl": "/ch06/repositories",
+      "srcEn": "/figs/ch06/fig-6-23.png",
+      "srcVi": "/figs-vi/ch06/fig-6-23.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 6.23 A client uses a REPOSITORY to store a new object.",
+      "captionVi": "Hình 6.23 Client dùng REPOSITORY để lưu trữ một đối tượng mới."
+    },
+    "7.4": {
+      "id": "fig-7-4",
+      "code": "7.4",
+      "chapter": "ch07",
+      "pageUrl": "/ch07/aggregate-boundaries",
+      "srcEn": "/figs/ch07/fig-7-4.png",
+      "srcVi": "/figs-vi/ch07/fig-7-4.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 7.4 REPOSITORIES give access to selected AGGREGATE roots.",
+      "captionVi": "Hình 7.4 REPOSITORY cung cấp quyền truy cập vào các root AGGREGATE được chọn."
+    },
+    "7.9": {
+      "id": "fig-7-9",
+      "code": "7.9",
+      "chapter": "ch07",
+      "pageUrl": "/ch07/introducing-a-new-feature-allocation-checking",
+      "srcEn": "/figs/ch07/fig-7-9.png",
+      "srcVi": "/figs-vi/ch07/fig-7-9.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 7.9 Our Booking Application must use information from the Sales Management System and from our own domain REPOSITORIES.",
+      "captionVi": "Hình 7.9 Booking Application phải dùng thông tin từ Sales Management System và từ các REPOSITORY domain riêng."
+    },
+    "7.1": {
+      "id": "fig-7-1",
+      "code": "7.1",
+      "chapter": "ch07",
+      "pageUrl": "/ch07/introducing-the-cargo-shipping-system",
+      "srcEn": "/figs/ch07/fig-7-1.png",
+      "srcVi": "/figs-vi/ch07/fig-7-1.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 7.1 A class diagram representing a model of the shipping domain",
+      "captionVi": "Hình 7.1 Sơ đồ lớp biểu diễn một model của domain vận tải"
+    },
+    "7.7": {
+      "id": "fig-7-7",
+      "code": "7.7",
+      "chapter": "ch07",
+      "pageUrl": "/ch07/modules-in-the-shipping-model",
+      "srcEn": "/figs/ch07/fig-7-7.png",
+      "srcVi": "/figs-vi/ch07/fig-7-7.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 7.7 These MODULES do not convey domain knowledge.",
+      "captionVi": "Hình 7.7 Các MODULE này không truyền đạt tri thức domain."
+    },
+    "7.7B": {
+      "id": "fig-7-7-b",
+      "code": "7.7B",
+      "chapter": "ch07",
+      "pageUrl": "/ch07/modules-in-the-shipping-model",
+      "srcEn": "/figs/ch07/fig-7-7-b.png",
+      "srcVi": "/figs-vi/ch07/fig-7-7-b.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 7.7 shows a model neatly partitioned by a hypothetical enthusiastic reader of this book. This diagram is a variation on the infrastructure-driven packaging problem raised in Chapter 5. In this case, the objects have been grouped according to the pattern each follows. The result is that objects that conceptually have little relationship (low cohesion) are crammed together, and associations run willy-nilly between all the MODULES (high coupling). The packages tell a story, but it is not the story of shipping; it is the story of what the developer was reading at the time.",
+      "captionVi": "Hình 7.7 Cho thấy một model được phân chia gọn gàng bởi một độc giả giả định của cuốn sách này. Sơ đồ là biến thể của vấn đề đóng gói theo cơ sở hạ tầng (Chương 5). Các đối tượng được nhóm theo pattern, dẫn đến kết dính thấp và khớp nối cao giữa các MODULE."
+    },
+    "7.5": {
+      "id": "fig-7-5",
+      "code": "7.5",
+      "chapter": "ch07",
+      "pageUrl": "/ch07/object-creation",
+      "srcEn": "/figs/ch07/fig-7-5.png",
+      "srcVi": "/figs-vi/ch07/fig-7-5.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 7.5 Adding a Handling Event requires inserting it into a Delivery History.",
+      "captionVi": "Hình 7.5 Thêm một Handling Event yêu cầu chèn nó vào Delivery History."
+    },
+    "8.2": {
+      "id": "fig-8-2",
+      "code": "8.2",
+      "chapter": "ch08",
+      "pageUrl": "/ch08/a-decent-model-and-yet",
+      "srcEn": "/figs/ch08/fig-8-2.png",
+      "srcVi": "/figs-vi/ch08/fig-8-2.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 8.2",
+      "captionVi": "Hình 8.2"
+    },
+    "8.1": {
+      "id": "fig-8-1",
+      "code": "8.1",
+      "chapter": "ch08",
+      "pageUrl": "/ch08/a-decent-model-and-yet",
+      "srcEn": "/figs/ch08/fig-8-1.png",
+      "srcVi": "/figs-vi/ch08/fig-8-1.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 8.1 A model that assumes lender shares are fixed",
+      "captionVi": "Hình 8.1 Một model giả định rằng phần sở hữu của người cho vay là cố định"
+    },
+    "8.8": {
+      "id": "fig-8-8",
+      "code": "8.8",
+      "chapter": "ch08",
+      "pageUrl": "/ch08/a-deeper-model",
+      "srcEn": "/figs/ch08/fig-8-8.png",
+      "srcVi": "/figs-vi/ch08/fig-8-8.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 8.8 The Loan model using Share Pie",
+      "captionVi": "Hình 8.8 Model Loan dùng Share Pie"
+    },
+    "8.5": {
+      "id": "fig-8-5",
+      "code": "8.5",
+      "chapter": "ch08",
+      "pageUrl": "/ch08/the-breakthrough",
+      "srcEn": "/figs/ch08/fig-8-5.png",
+      "srcVi": "/figs-vi/ch08/fig-8-5.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 8.5 Principal payments are always distributed proportional to shares in the outstanding Loan.",
+      "captionVi": "Hình 8.5 Các khoản trả gốc luôn được phân bổ theo tỉ lệ phần trong khoản Loan còn outstanding."
+    },
+    "8.6": {
+      "id": "fig-8-6",
+      "code": "8.6",
+      "chapter": "ch08",
+      "pageUrl": "/ch08/the-breakthrough",
+      "srcEn": "/figs/ch08/fig-8-6.png",
+      "srcVi": "/figs-vi/ch08/fig-8-6.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 8.6 Fee payments are always distributed proportionally to shares in the Facility.",
+      "captionVi": "Hình 8.6 Các khoản phí luôn được phân bổ theo tỉ lệ phần trong Facility."
+    },
+    "8.7": {
+      "id": "fig-8-7",
+      "code": "8.7",
+      "chapter": "ch08",
+      "pageUrl": "/ch08/the-breakthrough",
+      "srcEn": "/figs/ch08/fig-8-7.png",
+      "srcVi": "/figs-vi/ch08/fig-8-7.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 8.7 An abstract model of shares",
+      "captionVi": "Hình 8.7 Một model trừu tượng về các phần (share)"
+    },
+    "9.15": {
+      "id": "fig-9-15",
+      "code": "9.15",
+      "chapter": "ch09",
+      "pageUrl": "/ch09/applying-and-implementing-specification",
+      "srcEn": "/figs/ch09/fig-9-15.png",
+      "srcVi": "/figs-vi/ch09/fig-9-15.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 9.15 The interaction between REPOSITORY and SPECIFICATION",
+      "captionVi": "Hình 9.15 Sự tương tác giữa REPOSITORY và SPECIFICATION"
+    },
+    "9.16": {
+      "id": "fig-9-16",
+      "code": "9.16",
+      "chapter": "ch09",
+      "pageUrl": "/ch09/applying-and-implementing-specification",
+      "srcEn": "/figs/ch09/fig-9-16.png",
+      "srcVi": "/figs-vi/ch09/fig-9-16.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 9.16 A model for warehouse storage",
+      "captionVi": "Hình 9.16 Một model cho việc lưu kho"
+    },
+    "9.1": {
+      "id": "fig-9-1",
+      "code": "9.1",
+      "chapter": "ch09",
+      "pageUrl": "/ch09/digging-out-concepts",
+      "srcEn": "/figs/ch09/fig-9-1.png",
+      "srcVi": "/figs-vi/ch09/fig-9-1.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 9.1",
+      "captionVi": "Hình 9.1"
+    },
+    "9.3": {
+      "id": "fig-9-3",
+      "code": "9.3",
+      "chapter": "ch09",
+      "pageUrl": "/ch09/digging-out-concepts",
+      "srcEn": "/figs/ch09/fig-9-3.png",
+      "srcVi": "/figs-vi/ch09/fig-9-3.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 9.3",
+      "captionVi": "Hình 9.3"
+    },
+    "9.4": {
+      "id": "fig-9-4",
+      "code": "9.4",
+      "chapter": "ch09",
+      "pageUrl": "/ch09/digging-out-concepts",
+      "srcEn": "/figs/ch09/fig-9-4.png",
+      "srcVi": "/figs-vi/ch09/fig-9-4.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 9.4 An awkward model",
+      "captionVi": "Hình 9.4 Một model còn lúng túng"
+    },
+    "9.5": {
+      "id": "fig-9-5",
+      "code": "9.5",
+      "chapter": "ch09",
+      "pageUrl": "/ch09/digging-out-concepts",
+      "srcEn": "/figs/ch09/fig-9-5.png",
+      "srcVi": "/figs-vi/ch09/fig-9-5.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 9.5",
+      "captionVi": "Hình 9.5"
+    },
+    "9.7": {
+      "id": "fig-9-7",
+      "code": "9.7",
+      "chapter": "ch09",
+      "pageUrl": "/ch09/digging-out-concepts",
+      "srcEn": "/figs/ch09/fig-9-7.png",
+      "srcVi": "/figs-vi/ch09/fig-9-7.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 9.7",
+      "captionVi": "Hình 9.7"
+    },
+    "9.6": {
+      "id": "fig-9-6",
+      "code": "9.6",
+      "chapter": "ch09",
+      "pageUrl": "/ch09/digging-out-concepts",
+      "srcEn": "/figs/ch09/fig-9-6.png",
+      "srcVi": "/figs-vi/ch09/fig-9-6.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 9.6",
+      "captionVi": "Hình 9.6"
+    },
+    "9.9": {
+      "id": "fig-9-9",
+      "code": "9.9",
+      "chapter": "ch09",
+      "pageUrl": "/ch09/digging-out-concepts",
+      "srcEn": "/figs/ch09/fig-9-9.png",
+      "srcVi": "/figs-vi/ch09/fig-9-9.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 9.9 A somewhat deeper model based on book learning",
+      "captionVi": "Hình 9.9 Một model sâu hơn đôi chút dựa trên học từ sách"
+    },
+    "10.13": {
+      "id": "fig-10-13",
+      "code": "10.13",
+      "chapter": "ch10",
+      "pageUrl": "/ch10/conceptual-contours",
+      "srcEn": "/figs/ch10/fig-10-13.png",
+      "srcVi": "/figs-vi/ch10/fig-10-13.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 10.13",
+      "captionVi": "Hình 10.13"
+    },
+    "10.12": {
+      "id": "fig-10-12",
+      "code": "10.12",
+      "chapter": "ch10",
+      "pageUrl": "/ch10/conceptual-contours",
+      "srcEn": "/figs/ch10/fig-10-12.png",
+      "srcVi": "/figs-vi/ch10/fig-10-12.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 10.12 This model accommodates adding new kinds of Accrual Schedules.",
+      "captionVi": "Hình 10.12 Model này dung nạp việc thêm các loại Accrual Schedule mới."
+    },
+    "10.15": {
+      "id": "fig-10-15",
+      "code": "10.15",
+      "chapter": "ch10",
+      "pageUrl": "/ch10/declarative-design",
+      "srcEn": "/figs/ch10/fig-10-15.png",
+      "srcVi": "/figs-vi/ch10/fig-10-15.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 10.15 The SPECIFICATION for a gasoline container has been tightened.",
+      "captionVi": "Hình 10.15 SPECIFICATION cho container xăng đã bị siết chặt."
+    },
+    "10.17": {
+      "id": "fig-10-17",
+      "code": "10.17",
+      "chapter": "ch10",
+      "pageUrl": "/ch10/integrating-the-patterns-shares-math",
+      "srcEn": "/figs/ch10/fig-10-17.png",
+      "srcVi": "/figs-vi/ch10/fig-10-17.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 10.17",
+      "captionVi": "Hình 10.17"
+    },
+    "10.18": {
+      "id": "fig-10-18",
+      "code": "10.18",
+      "chapter": "ch10",
+      "pageUrl": "/ch10/integrating-the-patterns-shares-math",
+      "srcEn": "/figs/ch10/fig-10-18.png",
+      "srcVi": "/figs-vi/ch10/fig-10-18.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 10.18",
+      "captionVi": "Hình 10.18"
+    },
+    "10.20": {
+      "id": "fig-10-20",
+      "code": "10.20",
+      "chapter": "ch10",
+      "pageUrl": "/ch10/integrating-the-patterns-shares-math",
+      "srcEn": "/figs/ch10/fig-10-20.png",
+      "srcVi": "/figs-vi/ch10/fig-10-20.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 10.20",
+      "captionVi": "Hình 10.20"
+    },
+    "10.2": {
+      "id": "fig-10-2",
+      "code": "10.2",
+      "chapter": "ch10",
+      "pageUrl": "/ch10/intention-revealing-interfaces",
+      "srcEn": "/figs/ch10/fig-10-2.png",
+      "srcVi": "/figs-vi/ch10/fig-10-2.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 10.2",
+      "captionVi": "Hình 10.2"
+    },
+    "10.3": {
+      "id": "fig-10-3",
+      "code": "10.3",
+      "chapter": "ch10",
+      "pageUrl": "/ch10/intention-revealing-interfaces",
+      "srcEn": "/figs/ch10/fig-10-3.png",
+      "srcVi": "/figs-vi/ch10/fig-10-3.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 10.3",
+      "captionVi": "Hình 10.3"
+    },
+    "10.5": {
+      "id": "fig-10-5",
+      "code": "10.5",
+      "chapter": "ch10",
+      "pageUrl": "/ch10/side-effect-free-functions",
+      "srcEn": "/figs/ch10/fig-10-5.png",
+      "srcVi": "/figs-vi/ch10/fig-10-5.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 10.5 The side effects of the mixIn() method",
+      "captionVi": "Hình 10.5 Các side effect của method mixIn()"
+    },
+    "10.6": {
+      "id": "fig-10-6",
+      "code": "10.6",
+      "chapter": "ch10",
+      "pageUrl": "/ch10/side-effect-free-functions",
+      "srcEn": "/figs/ch10/fig-10-6.png",
+      "srcVi": "/figs-vi/ch10/fig-10-6.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 10.6",
+      "captionVi": "Hình 10.6"
+    },
+    "10.7": {
+      "id": "fig-10-7",
+      "code": "10.7",
+      "chapter": "ch10",
+      "pageUrl": "/ch10/side-effect-free-functions",
+      "srcEn": "/figs/ch10/fig-10-7.png",
+      "srcVi": "/figs-vi/ch10/fig-10-7.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 10.7",
+      "captionVi": "Hình 10.7"
+    },
+    "10.8": {
+      "id": "fig-10-8",
+      "code": "10.8",
+      "chapter": "ch10",
+      "pageUrl": "/ch10/side-effect-free-functions",
+      "srcEn": "/figs/ch10/fig-10-8.png",
+      "srcVi": "/figs-vi/ch10/fig-10-8.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 10.8",
+      "captionVi": "Hình 10.8"
+    },
+    "11.3": {
+      "id": "fig-11-3",
+      "code": "11.3",
+      "chapter": "ch11",
+      "pageUrl": "/ch11/accounting-models-in-analysis-patterns",
+      "srcEn": "/figs/ch11/fig-11-3.png",
+      "srcVi": "/figs-vi/ch11/fig-11-3.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 11.3 A transaction model",
+      "captionVi": "Hình 11.3 Một model giao dịch"
+    },
+    "11.2": {
+      "id": "fig-11-2",
+      "code": "11.2",
+      "chapter": "ch11",
+      "pageUrl": "/ch11/accounting-models-in-analysis-patterns",
+      "srcEn": "/figs/ch11/fig-11-2.png",
+      "srcVi": "/figs-vi/ch11/fig-11-2.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 11.2 A basic accounting",
+      "captionVi": "Hình 11.2 Một model kế toán cơ bản"
+    },
+    "11.4": {
+      "id": "fig-11-4",
+      "code": "11.4",
+      "chapter": "ch11",
+      "pageUrl": "/ch11/accounting-models-in-analysis-patterns",
+      "srcEn": "/figs/ch11/fig-11-4.png",
+      "srcVi": "/figs-vi/ch11/fig-11-4.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 11.4 The new model proposal",
+      "captionVi": "Hình 11.4 Đề xuất model mới"
+    },
+    "11.5": {
+      "id": "fig-11-5",
+      "code": "11.5",
+      "chapter": "ch11",
+      "pageUrl": "/ch11/accounting-models-in-analysis-patterns",
+      "srcEn": "/figs/ch11/fig-11-5.png",
+      "srcVi": "/figs-vi/ch11/fig-11-5.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 11.5 Original class diagram, accruals separated from payment",
+      "captionVi": "Hình 11.5 Sơ đồ lớp gốc, accrual tách khỏi thanh toán"
+    },
+    "11.6": {
+      "id": "fig-11-6",
+      "code": "11.6",
+      "chapter": "ch11",
+      "pageUrl": "/ch11/accounting-models-in-analysis-patterns",
+      "srcEn": "/figs/ch11/fig-11-6.png",
+      "srcVi": "/figs-vi/ch11/fig-11-6.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 11.6 The account-based diagram, without Transaction",
+      "captionVi": "Hình 11.6 Sơ đồ theo Account, không còn Transaction"
+    },
+    "11.7": {
+      "id": "fig-11-7",
+      "code": "11.7",
+      "chapter": "ch11",
+      "pageUrl": "/ch11/accounting-models-in-analysis-patterns",
+      "srcEn": "/figs/ch11/fig-11-7.png",
+      "srcVi": "/figs-vi/ch11/fig-11-7.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 11.7 The class diagram after the implementation",
+      "captionVi": "Hình 11.7 Sơ đồ lớp sau khi cài đặt"
+    },
+    "11.8": {
+      "id": "fig-11-8",
+      "code": "11.8",
+      "chapter": "ch11",
+      "pageUrl": "/ch11/insight-into-the-nightly-batch",
+      "srcEn": "/figs/ch11/fig-11-8.png",
+      "srcVi": "/figs-vi/ch11/fig-11-8.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 11.8 The class diagram of the basic posting rule",
+      "captionVi": "Hình 11.8 Sơ đồ lớp của posting rule cơ bản"
+    },
+    "11.9": {
+      "id": "fig-11-9",
+      "code": "11.9",
+      "chapter": "ch11",
+      "pageUrl": "/ch11/insight-into-the-nightly-batch",
+      "srcEn": "/figs/ch11/fig-11-9.png",
+      "srcVi": "/figs-vi/ch11/fig-11-9.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 11.9 A shot at using Posting Rules in the batch",
+      "captionVi": "Hình 11.9 Một phương án dùng Posting Rules trong batch"
+    },
+    "11.11": {
+      "id": "fig-11-11",
+      "code": "11.11",
+      "chapter": "ch11",
+      "pageUrl": "/ch11/insight-into-the-nightly-batch",
+      "srcEn": "/figs/ch11/fig-11-11.png",
+      "srcVi": "/figs-vi/ch11/fig-11-11.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 11.11 Sequence diagram showing rule firing",
+      "captionVi": "Hình 11.11 Sơ đồ tuần tự thể hiện việc kích hoạt quy tắc"
+    },
+    "12.3": {
+      "id": "fig-12-3",
+      "code": "12.3",
+      "chapter": "ch12",
+      "pageUrl": "/ch12/composite",
+      "srcEn": "/figs/ch12/fig-12-3.png",
+      "srcVi": "/figs-vi/ch12/fig-12-3.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 12.3 A schematic of a \"route\" made up of \"legs\"",
+      "captionVi": "Hình 12.3 Sơ đồ nguyên tắc của một \"lộ trình\" ghép từ các \"chặng\""
+    },
+    "12.4": {
+      "id": "fig-12-4",
+      "code": "12.4",
+      "chapter": "ch12",
+      "pageUrl": "/ch12/composite",
+      "srcEn": "/figs/ch12/fig-12-4.png",
+      "srcVi": "/figs-vi/ch12/fig-12-4.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 12.4 A class diagram of a Route made up of Legs",
+      "captionVi": "Hình 12.4 Sơ đồ lớp của Route ghép từ các Leg"
+    },
+    "12.5": {
+      "id": "fig-12-5",
+      "code": "12.5",
+      "chapter": "ch12",
+      "pageUrl": "/ch12/composite",
+      "srcEn": "/figs/ch12/fig-12-5.png",
+      "srcVi": "/figs-vi/ch12/fig-12-5.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 12.5 The developers' conception of a route",
+      "captionVi": "Hình 12.5 Quan niệm về lộ trình của các nhà phát triển"
+    },
+    "12.6": {
+      "id": "fig-12-6",
+      "code": "12.6",
+      "chapter": "ch12",
+      "pageUrl": "/ch12/composite",
+      "srcEn": "/figs/ch12/fig-12-6.png",
+      "srcVi": "/figs-vi/ch12/fig-12-6.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 12.6 The business experts' conception of a route",
+      "captionVi": "Hình 12.6 Quan niệm về lộ trình của các chuyên gia nghiệp vụ"
+    },
+    "12.7": {
+      "id": "fig-12-7",
+      "code": "12.7",
+      "chapter": "ch12",
+      "pageUrl": "/ch12/composite",
+      "srcEn": "/figs/ch12/fig-12-7.png",
+      "srcVi": "/figs-vi/ch12/fig-12-7.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 12.7 The elaborated class diagram of Route",
+      "captionVi": "Hình 12.7 Sơ đồ lớp hoàn chỉnh của Route"
+    },
+    "12.1": {
+      "id": "fig-12-1",
+      "code": "12.1",
+      "chapter": "ch12",
+      "pageUrl": "/ch12/strategy-a-k-a-policy",
+      "srcEn": "/figs/ch12/fig-12-1.png",
+      "srcVi": "/figs-vi/ch12/fig-12-1.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 12.1 A SERVICE interface with options will need conditional logic.",
+      "captionVi": "Hình 12.1 Một interface SERVICE có các tùy chọn sẽ cần logic điều kiện."
+    },
+    "12.2": {
+      "id": "fig-12-2",
+      "code": "12.2",
+      "chapter": "ch12",
+      "pageUrl": "/ch12/strategy-a-k-a-policy",
+      "srcEn": "/figs/ch12/fig-12-2.png",
+      "srcVi": "/figs-vi/ch12/fig-12-2.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 12.2 Options determined by choice of STRATEGY (POLICY) passed as argument",
+      "captionVi": "Hình 12.2 Các lựa chọn được quyết định bởi STRATEGY (POLICY) được truyền vào như tham số"
+    },
+    "14.8": {
+      "id": "fig-14-8",
+      "code": "14.8",
+      "chapter": "ch14",
+      "pageUrl": "/ch14/anticorruption-layer",
+      "srcEn": "/figs/ch14/fig-14-8.png",
+      "srcVi": "/figs-vi/ch14/fig-14-8.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 14.8 The structure of an ANTICORRUPTION LAYER",
+      "captionVi": "Hình 14.8 Cấu trúc của một ANTICORRUPTION LAYER"
+    },
+    "14.4": {
+      "id": "fig-14-4",
+      "code": "14.4",
+      "chapter": "ch14",
+      "pageUrl": "/ch14/context-map",
+      "srcEn": "/figs/ch14/fig-14-4.png",
+      "srcVi": "/figs-vi/ch14/fig-14-4.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 14.4 Translation of a query to the Network Traversal Service",
+      "captionVi": "Hình 14.4 (chưa dịch) Translation of a query to the Network Traversal Service"
+    },
+    "14.5": {
+      "id": "fig-14-5",
+      "code": "14.5",
+      "chapter": "ch14",
+      "pageUrl": "/ch14/context-map",
+      "srcEn": "/figs/ch14/fig-14-5.png",
+      "srcVi": "/figs-vi/ch14/fig-14-5.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 14.5 Translation of a route found by the Network Traversal Service",
+      "captionVi": "Hình 14.5 (chưa dịch) Translation of a route found by the Network Traversal Service"
+    },
+    "14.6": {
+      "id": "fig-14-6",
+      "code": "14.6",
+      "chapter": "ch14",
+      "pageUrl": "/ch14/context-map",
+      "srcEn": "/figs/ch14/fig-14-6.png",
+      "srcVi": "/figs-vi/ch14/fig-14-6.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 14.6 A two-way translator",
+      "captionVi": "Hình 14.6 (chưa dịch) A two-way translator"
+    },
+    "14.7": {
+      "id": "fig-14-7",
+      "code": "14.7",
+      "chapter": "ch14",
+      "pageUrl": "/ch14/context-map",
+      "srcEn": "/figs/ch14/fig-14-7.png",
+      "srcVi": "/figs-vi/ch14/fig-14-7.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 14.7",
+      "captionVi": "Hình 14.7 (chưa dịch)"
+    },
+    "14.9": {
+      "id": "fig-14-9",
+      "code": "14.9",
+      "chapter": "ch14",
+      "pageUrl": "/ch14/unifying-an-elephant",
+      "srcEn": "/figs/ch14/fig-14-9.png",
+      "srcVi": "/figs-vi/ch14/fig-14-9.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 14.9 Four contexts: no integration",
+      "captionVi": "Hình 14.9 Bốn context: không tích hợp"
+    },
+    "14.10": {
+      "id": "fig-14-10",
+      "code": "14.10",
+      "chapter": "ch14",
+      "pageUrl": "/ch14/unifying-an-elephant",
+      "srcEn": "/figs/ch14/fig-14-10.png",
+      "srcVi": "/figs-vi/ch14/fig-14-10.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 14.10 Four contexts: minimal integration",
+      "captionVi": "Hình 14.10 Bốn context: tích hợp tối thiểu"
+    },
+    "14.11": {
+      "id": "fig-14-11",
+      "code": "14.11",
+      "chapter": "ch14",
+      "pageUrl": "/ch14/unifying-an-elephant",
+      "srcEn": "/figs/ch14/fig-14-11.png",
+      "srcVi": "/figs-vi/ch14/fig-14-11.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 14.11 One context: crude integration",
+      "captionVi": "Hình 14.11 Một context: tích hợp thô sơ"
+    },
+    "15.1": {
+      "id": "fig-15-1",
+      "code": "15.1",
+      "chapter": "ch15",
+      "pageUrl": "/ch15/chapter-intro",
+      "srcEn": "/figs/ch15/fig-15-1.png",
+      "srcVi": "/figs-vi/ch15/fig-15-1.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 15.1 A navigation map for strategic distillation",
+      "captionVi": "Hình 15.1 Một bản đồ dẫn đường cho việc chưng cất chiến lược"
+    },
+    "15.3": {
+      "id": "fig-15-3",
+      "code": "15.3",
+      "chapter": "ch15",
+      "pageUrl": "/ch15/segregated-core",
+      "srcEn": "/figs/ch15/fig-15-3.png",
+      "srcVi": "/figs-vi/ch15/fig-15-3.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 15.3 Reliable delivery in adherence with customer requirements is the core goal of this project.",
+      "captionVi": "Hình 15.3 Giao hàng tin cậy đúng yêu cầu khách hàng là mục tiêu lõi của dự án này."
+    },
+    "15.4": {
+      "id": "fig-15-4",
+      "code": "15.4",
+      "chapter": "ch15",
+      "pageUrl": "/ch15/segregated-core",
+      "srcEn": "/figs/ch15/fig-15-4.png",
+      "srcVi": "/figs-vi/ch15/fig-15-4.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 15.4 Meaningful MODULES for non-CORE subdomains follow after the SEGREGATED CORE is complete.",
+      "captionVi": "Hình 15.4 Các MODULE có nghĩa cho các subdomain không thuộc CORE đến sau khi SEGREGATED CORE hoàn tất."
+    },
+    "16.15": {
+      "id": "fig-16-15",
+      "code": "16.15",
+      "chapter": "ch16",
+      "pageUrl": "/ch16/knowledge-level",
+      "srcEn": "/figs/ch16/fig-16-15.png",
+      "srcVi": "/figs-vi/ch16/fig-16-15.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 16.15 The old model, overconstrained for new requirements",
+      "captionVi": "Hình 16.15 Model cũ, bị ràng buộc quá mức cho các yêu cầu mới"
+    },
+    "16.16": {
+      "id": "fig-16-16",
+      "code": "16.16",
+      "chapter": "ch16",
+      "pageUrl": "/ch16/knowledge-level",
+      "srcEn": "/figs/ch16/fig-16-16.png",
+      "srcVi": "/figs-vi/ch16/fig-16-16.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 16.16 Some employees represented using the old model",
+      "captionVi": "Hình 16.16 Một số nhân viên được biểu diễn bằng model cũ"
+    },
+    "16.19": {
+      "id": "fig-16-19",
+      "code": "16.19",
+      "chapter": "ch16",
+      "pageUrl": "/ch16/knowledge-level",
+      "srcEn": "/figs/ch16/fig-16-19.png",
+      "srcVi": "/figs-vi/ch16/fig-16-19.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 16.19 The Type object allows requirements to be met.",
+      "captionVi": "Hình 16.19 Object Type cho phép đáp ứng các yêu cầu."
+    },
+    "16.20": {
+      "id": "fig-16-20",
+      "code": "16.20",
+      "chapter": "ch16",
+      "pageUrl": "/ch16/knowledge-level",
+      "srcEn": "/figs/ch16/fig-16-20.png",
+      "srcVi": "/figs-vi/ch16/fig-16-20.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 16.20 Each Employee Type is assigned a Retirement Plan.",
+      "captionVi": "Hình 16.20 Mỗi Loại Nhân viên được gán một Kế hoạch Hưu trí."
+    },
+    "16.22": {
+      "id": "fig-16-22",
+      "code": "16.22",
+      "chapter": "ch16",
+      "pageUrl": "/ch16/knowledge-level",
+      "srcEn": "/figs/ch16/fig-16-22.png",
+      "srcVi": "/figs-vi/ch16/fig-16-22.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 16.22 Payroll is now explicit, distinct from Employee Type.",
+      "captionVi": "Hình 16.22 Bảng lương giờ là tường minh, tách biệt khỏi Loại Nhân viên."
+    },
+    "16.23": {
+      "id": "fig-16-23",
+      "code": "16.23",
+      "chapter": "ch16",
+      "pageUrl": "/ch16/knowledge-level",
+      "srcEn": "/figs/ch16/fig-16-23.png",
+      "srcVi": "/figs-vi/ch16/fig-16-23.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 16.23 Each Employee Type now has a Retirement Plan and a Payroll.",
+      "captionVi": "Hình 16.23 Mỗi Loại Nhân viên giờ có một Kế hoạch Hưu trí và một Bảng lương."
+    },
+    "16.24": {
+      "id": "fig-16-24",
+      "code": "16.24",
+      "chapter": "ch16",
+      "pageUrl": "/ch16/pluggable-component-framework",
+      "srcEn": "/figs/ch16/fig-16-24.png",
+      "srcVi": "/figs-vi/ch16/fig-16-24.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 16.24 A highly simplified subset of the CIM interfaces, with sample implementations",
+      "captionVi": "Hình 16.24 Một tập con đơn giản hóa cao của các interface CIM, với các triển khai mẫu"
+    },
+    "16.25": {
+      "id": "fig-16-25",
+      "code": "16.25",
+      "chapter": "ch16",
+      "pageUrl": "/ch16/pluggable-component-framework",
+      "srcEn": "/figs/ch16/fig-16-25.png",
+      "srcVi": "/figs-vi/ch16/fig-16-25.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 16.25 The user places a lot in the next machine and logs the move into the computer.",
+      "captionVi": "Hình 16.25 Người dùng đặt một lot vào máy tiếp theo và ghi lại việc di chuyển vào máy tính."
+    },
+    "16.2": {
+      "id": "fig-16-2",
+      "code": "16.2",
+      "chapter": "ch16",
+      "pageUrl": "/ch16/responsibility-layers",
+      "srcEn": "/figs/ch16/fig-16-2.png",
+      "srcVi": "/figs-vi/ch16/fig-16-2.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 16.2 Ad hoc layering: What are these packages about?",
+      "captionVi": "Hình 16.2 Phân lớp tùy tiện: Những package này nói về điều gì?"
+    },
+    "16.5": {
+      "id": "fig-16-5",
+      "code": "16.5",
+      "chapter": "ch16",
+      "pageUrl": "/ch16/responsibility-layers",
+      "srcEn": "/figs/ch16/fig-16-5.png",
+      "srcVi": "/figs-vi/ch16/fig-16-5.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 16.5",
+      "captionVi": "Hình 16.5 Một truy vấn thay thế quan hệ hai chiều vi phạm việc phân lớp."
+    },
+    "16.4": {
+      "id": "fig-16-4",
+      "code": "16.4",
+      "chapter": "ch16",
+      "pageUrl": "/ch16/responsibility-layers",
+      "srcEn": "/figs/ch16/fig-16-4.png",
+      "srcVi": "/figs-vi/ch16/fig-16-4.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 16.4 Using the model to route a cargo during booking",
+      "captionVi": "Hình 16.4 Sử dụng model để định tuyến hàng hóa trong quá trình đặt chỗ"
+    },
+    "16.7": {
+      "id": "fig-16-7",
+      "code": "16.7",
+      "chapter": "ch16",
+      "pageUrl": "/ch16/responsibility-layers",
+      "srcEn": "/figs/ch16/fig-16-7.png",
+      "srcVi": "/figs-vi/ch16/fig-16-7.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 16.7 Refactoring the model to conform to the new layering structure",
+      "captionVi": "Hình 16.7 Tái cấu trúc model để phù hợp với cấu trúc phân lớp mới"
+    },
+    "16.8": {
+      "id": "fig-16-8",
+      "code": "16.8",
+      "chapter": "ch16",
+      "pageUrl": "/ch16/responsibility-layers",
+      "srcEn": "/figs/ch16/fig-16-8.png",
+      "srcVi": "/figs-vi/ch16/fig-16-8.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 16.8 The restructured and refactored model",
+      "captionVi": "Hình 16.8 Model được tái cấu trúc và tổ chức lại"
+    },
+    "16.9": {
+      "id": "fig-16-9",
+      "code": "16.9",
+      "chapter": "ch16",
+      "pageUrl": "/ch16/responsibility-layers",
+      "srcEn": "/figs/ch16/fig-16-9.png",
+      "srcVi": "/figs-vi/ch16/fig-16-9.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 16.9 A possible design for routing hazardous cargo",
+      "captionVi": "Hình 16.9 Một thiết kế khả thi để định tuyến hàng hóa nguy hiểm"
+    },
+    "16.10": {
+      "id": "fig-16-10",
+      "code": "16.10",
+      "chapter": "ch16",
+      "pageUrl": "/ch16/responsibility-layers",
+      "srcEn": "/figs/ch16/fig-16-10.png",
+      "srcVi": "/figs-vi/ch16/fig-16-10.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 16.10",
+      "captionVi": "Hình 16.10 Sơ đồ tương tác cho việc định tuyến hàng hóa nguy hiểm"
+    },
+    "16.12": {
+      "id": "fig-16-12",
+      "code": "16.12",
+      "chapter": "ch16",
+      "pageUrl": "/ch16/responsibility-layers",
+      "srcEn": "/figs/ch16/fig-16-12.png",
+      "srcVi": "/figs-vi/ch16/fig-16-12.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 16.12",
+      "captionVi": "Hình 16.12 Tương tác điển hình trong hệ thống phân lớp"
+    },
+    "17.1": {
+      "id": "fig-17-1",
+      "code": "17.1",
+      "chapter": "ch17",
+      "pageUrl": "/ch17/combining-large-scale-structures-and-bounded-contexts",
+      "srcEn": "/figs/ch17/fig-17-1.png",
+      "srcVi": "/figs-vi/ch17/fig-17-1.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 17.1",
+      "captionVi": "Hình 17.1"
+    },
+    "17.2": {
+      "id": "fig-17-2",
+      "code": "17.2",
+      "chapter": "ch17",
+      "pageUrl": "/ch17/combining-large-scale-structures-and-bounded-contexts",
+      "srcEn": "/figs/ch17/fig-17-2.png",
+      "srcVi": "/figs-vi/ch17/fig-17-2.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 17.2 Structuring a model within a single BOUNDED CONTEXT",
+      "captionVi": "Hình 17.2 Sắp xếp một model trong một BOUNDED CONTEXT duy nhất"
+    },
+    "17.3": {
+      "id": "fig-17-3",
+      "code": "17.3",
+      "chapter": "ch17",
+      "pageUrl": "/ch17/combining-large-scale-structures-and-bounded-contexts",
+      "srcEn": "/figs/ch17/fig-17-3.png",
+      "srcVi": "/figs-vi/ch17/fig-17-3.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 17.3 Structure imposed on the relationships of components of distinct BOUNDED CONTEXTS",
+      "captionVi": "Hình 17.3 Cấu trúc áp lên quan hệ giữa các component của những BOUNDED CONTEXT khác nhau"
+    },
+    "17.4": {
+      "id": "fig-17-4",
+      "code": "17.4",
+      "chapter": "ch17",
+      "pageUrl": "/ch17/combining-large-scale-structures-and-bounded-contexts",
+      "srcEn": "/figs/ch17/fig-17-4.png",
+      "srcVi": "/figs-vi/ch17/fig-17-4.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 17.4 A structure that allows some components to span layers",
+      "captionVi": "Hình 17.4 Một cấu trúc cho phép một số component xuyên tầng"
+    },
+    "17.5": {
+      "id": "fig-17-5",
+      "code": "17.5",
+      "chapter": "ch17",
+      "pageUrl": "/ch17/combining-large-scale-structures-and-bounded-contexts",
+      "srcEn": "/figs/ch17/fig-17-5.png",
+      "srcVi": "/figs-vi/ch17/fig-17-5.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 17.5 The same structure applied within a CONTEXT and across the CONTEXT",
+      "captionVi": "Hình 17.5 Cùng một cấu trúc áp trong một CONTEXT và xuyên qua CONTEXT"
+    },
+    "17.6": {
+      "id": "fig-17-6",
+      "code": "17.6",
+      "chapter": "ch17",
+      "pageUrl": "/ch17/combining-large-scale-structures-and-distillation",
+      "srcEn": "/figs/ch17/fig-17-6.png",
+      "srcVi": "/figs-vi/ch17/fig-17-6.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 17.6",
+      "captionVi": "Hình 17.6"
+    }
+  },
+  "byId": {
+    "fig-1-2": {
+      "id": "fig-1-2",
+      "chapter": "ch01",
+      "pageUrl": "/ch01/chapter-intro",
+      "figCodes": [
+        "1.2"
+      ],
+      "srcEn": "/figs/ch01/fig-1-2.png",
+      "srcVi": "/figs-vi/ch01/fig-1-2.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 1.2",
+      "captionVi": "Hình 1.2",
+      "sha256En": "f4a50db3169fd3e9251b7bbd7ad532b8c75b5a427f3cb33f4b538e0eaa2b6132",
+      "sha256Vi": "f4a50db3169fd3e9251b7bbd7ad532b8c75b5a427f3cb33f4b538e0eaa2b6132"
+    },
+    "fig-1-4": {
+      "id": "fig-1-4",
+      "chapter": "ch01",
+      "pageUrl": "/ch01/chapter-intro",
+      "figCodes": [
+        "1.4"
+      ],
+      "srcEn": "/figs/ch01/fig-1-4.png",
+      "srcVi": "/figs-vi/ch01/fig-1-4.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 1.4",
+      "captionVi": "Hình 1.4",
+      "sha256En": "333ab767cc7d193a0971dd7bbe9e3f96b9589b3968c7279aac53f4e365874ef5",
+      "sha256Vi": "333ab767cc7d193a0971dd7bbe9e3f96b9589b3968c7279aac53f4e365874ef5"
+    },
+    "fig-1-3": {
+      "id": "fig-1-3",
+      "chapter": "ch01",
+      "pageUrl": "/ch01/chapter-intro",
+      "figCodes": [
+        "1.3"
+      ],
+      "srcEn": "/figs/ch01/fig-1-3.png",
+      "srcVi": "/figs-vi/ch01/fig-1-3.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 1.3",
+      "captionVi": "Hình 1.3",
+      "sha256En": "c17081e687c6dc58676f13dee7bb63e5989872fa19d62e5b98b6d29150959515",
+      "sha256Vi": "c17081e687c6dc58676f13dee7bb63e5989872fa19d62e5b98b6d29150959515"
+    },
+    "fig-1-5": {
+      "id": "fig-1-5",
+      "chapter": "ch01",
+      "pageUrl": "/ch01/chapter-intro",
+      "figCodes": [
+        "1.5"
+      ],
+      "srcEn": "/figs/ch01/fig-1-5.png",
+      "srcVi": "/figs-vi/ch01/fig-1-5.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 1.5",
+      "captionVi": "Hình 1.5",
+      "sha256En": "9de34c3745f54bb8e5a4f55498d0fc75caaebec0dc604d899e818e6de0aa81cd",
+      "sha256Vi": "9de34c3745f54bb8e5a4f55498d0fc75caaebec0dc604d899e818e6de0aa81cd"
+    },
+    "fig-1-6": {
+      "id": "fig-1-6",
+      "chapter": "ch01",
+      "pageUrl": "/ch01/chapter-intro",
+      "figCodes": [
+        "1.6"
+      ],
+      "srcEn": "/figs/ch01/fig-1-6.png",
+      "srcVi": "/figs-vi/ch01/fig-1-6.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 1.6",
+      "captionVi": "Hình 1.6",
+      "sha256En": "435befb4950bf5034dffedfa87711f87a17d718e7295fb106321883821d85044",
+      "sha256Vi": "435befb4950bf5034dffedfa87711f87a17d718e7295fb106321883821d85044"
+    },
+    "fig-1-7": {
+      "id": "fig-1-7",
+      "chapter": "ch01",
+      "pageUrl": "/ch01/chapter-intro",
+      "figCodes": [
+        "1.7"
+      ],
+      "srcEn": "/figs/ch01/fig-1-7.png",
+      "srcVi": "/figs-vi/ch01/fig-1-7.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 1.7",
+      "captionVi": "Hình 1.7",
+      "sha256En": "11d85053d472001e0e54d99c4c56137639d250a83596573fa29f79fefa16f06f",
+      "sha256Vi": "11d85053d472001e0e54d99c4c56137639d250a83596573fa29f79fefa16f06f"
+    },
+    "fig-1-8": {
+      "id": "fig-1-8",
+      "chapter": "ch01",
+      "pageUrl": "/ch01/knowledge-rich-design",
+      "figCodes": [
+        "1.8"
+      ],
+      "srcEn": "/figs/ch01/fig-1-8.png",
+      "srcVi": "/figs-vi/ch01/fig-1-8.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 1.8",
+      "captionVi": "Hình 1.8",
+      "sha256En": "078681255a900d2740682e934582df5891cc95b8150842df18e6d6e24f1196ab",
+      "sha256Vi": "078681255a900d2740682e934582df5891cc95b8150842df18e6d6e24f1196ab"
+    },
+    "fig-1-9": {
+      "id": "fig-1-9",
+      "chapter": "ch01",
+      "pageUrl": "/ch01/knowledge-rich-design",
+      "figCodes": [
+        "1.9"
+      ],
+      "srcEn": "/figs/ch01/fig-1-9.png",
+      "srcVi": "/figs-vi/ch01/fig-1-9.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 1.9",
+      "captionVi": "Hình 1.9",
+      "sha256En": "d2b210ca16767e4f86f5391cca64473b77ba1021dde2522d00ed3379e12c49bf",
+      "sha256Vi": "d2b210ca16767e4f86f5391cca64473b77ba1021dde2522d00ed3379e12c49bf"
+    },
+    "fig-2-5": {
+      "id": "fig-2-5",
+      "chapter": "ch02",
+      "pageUrl": "/ch02/explanatory-models",
+      "figCodes": [
+        "2.5"
+      ],
+      "srcEn": "/figs/ch02/fig-2-5.png",
+      "srcVi": "/figs-vi/ch02/fig-2-5.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 2.5 An explanatory model for a shipping route",
+      "captionVi": "Hình 2.5 Một mô hình giải thích cho hành trình vận tải",
+      "sha256En": "faab408525f7e4c3339a7f2d0e3507d5bc88d11ddcc998b0967cfb5d099e5b66",
+      "sha256Vi": "faab408525f7e4c3339a7f2d0e3507d5bc88d11ddcc998b0967cfb5d099e5b66"
+    },
+    "fig-2-4": {
+      "id": "fig-2-4",
+      "chapter": "ch02",
+      "pageUrl": "/ch02/explanatory-models",
+      "figCodes": [
+        "2.4"
+      ],
+      "srcEn": "/figs/ch02/fig-2-4.png",
+      "srcVi": "/figs-vi/ch02/fig-2-4.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 2.4 A class diagram for a shipping route",
+      "captionVi": "Hình 2.4 Sơ đồ lớp cho một hành trình vận tải",
+      "sha256En": "8c1cad958ef6ab6e016e5f2e7c65507bc49f8d0c6ccd13af36aab50d6e3c87e2",
+      "sha256Vi": "8c1cad958ef6ab6e016e5f2e7c65507bc49f8d0c6ccd13af36aab50d6e3c87e2"
+    },
+    "fig-2-1": {
+      "id": "fig-2-1",
+      "chapter": "ch02",
+      "pageUrl": "/ch02/ubiquitous-language",
+      "figCodes": [
+        "2.1"
+      ],
+      "srcEn": "/figs/ch02/fig-2-1.png",
+      "srcVi": "/figs-vi/ch02/fig-2-1.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 2.1",
+      "captionVi": "Hình 2.1",
+      "sha256En": "2e5e1558613464fa31a118e5ffc70a34d244748b31da30668cabb21808dbb732",
+      "sha256Vi": "2e5e1558613464fa31a118e5ffc70a34d244748b31da30668cabb21808dbb732"
+    },
+    "fig-3-2": {
+      "id": "fig-3-2",
+      "chapter": "ch03",
+      "pageUrl": "/ch03/modeling-paradigms-and-tool-support",
+      "figCodes": [
+        "3.2"
+      ],
+      "srcEn": "/figs/ch03/fig-3-2.png",
+      "srcVi": "/figs-vi/ch03/fig-3-2.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 3.2 An explanatory diagram of buses and nets",
+      "captionVi": "Hình 3.2 Sơ đồ minh họa các bus và net",
+      "sha256En": "37ecb345eef0b23493a0813535c876ad52a14b46c2262355985c259f1d564bac",
+      "sha256Vi": "37ecb345eef0b23493a0813535c876ad52a14b46c2262355985c259f1d564bac"
+    },
+    "fig-3-3": {
+      "id": "fig-3-3",
+      "chapter": "ch03",
+      "pageUrl": "/ch03/modeling-paradigms-and-tool-support",
+      "figCodes": [
+        "3.3"
+      ],
+      "srcEn": "/figs/ch03/fig-3-3.png",
+      "srcVi": "/figs-vi/ch03/fig-3-3.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 3.3 A class diagram oriented toward efficient assignment of layout rules",
+      "captionVi": "Hình 3.3 Sơ đồ lớp hướng đến việc gán quy tắc bố trí hiệu quả",
+      "sha256En": "50fa389c05920353e86e51e97409456c5c3a47811221ec0612d00c88aec1b2e0",
+      "sha256Vi": "50fa389c05920353e86e51e97409456c5c3a47811221ec0612d00c88aec1b2e0"
+    },
+    "fig-4-1": {
+      "id": "fig-4-1",
+      "chapter": "ch04",
+      "pageUrl": "/ch04/layered-architecture",
+      "figCodes": [
+        "4.1"
+      ],
+      "srcEn": "/figs/ch04/fig-4-1.png",
+      "srcVi": "/figs-vi/ch04/fig-4-1.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 4.1 Objects carry out responsibilities consistent with their layer and are more coupled to other objects in their layer.",
+      "captionVi": "Hình 4.1 Các đối tượng thực hiện trách nhiệm phù hợp với lớp của chúng và được kết hợp chặt hơn với các đối tượng khác trong cùng lớp.",
+      "sha256En": "72583d113fb37a50af149121753de6dd0c57bef12db1505329367f1c54ec1830",
+      "sha256Vi": "72583d113fb37a50af149121753de6dd0c57bef12db1505329367f1c54ec1830"
+    },
+    "fig-5-2": {
+      "id": "fig-5-2",
+      "chapter": "ch05",
+      "pageUrl": "/ch05/associations",
+      "figCodes": [
+        "5.2"
+      ],
+      "srcEn": "/figs/ch05/fig-5-2.png",
+      "srcVi": "/figs-vi/ch05/fig-5-2.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 5.2 Constrained associations communicate more knowledge and are more practical designs.",
+      "captionVi": "Hình 5.2 Các association bị ràng buộc truyền đạt nhiều tri thức hơn và là những thiết kế thực tế hơn.",
+      "sha256En": "4efe9bcaf0fed7e9dc0818747f73fafca674b97ac4fdc5ac77cb84e0dbafaa97",
+      "sha256Vi": "4efe9bcaf0fed7e9dc0818747f73fafca674b97ac4fdc5ac77cb84e0dbafaa97"
+    },
+    "fig-5-1": {
+      "id": "fig-5-1",
+      "chapter": "ch05",
+      "pageUrl": "/ch05/associations",
+      "figCodes": [
+        "5.1"
+      ],
+      "srcEn": "/figs/ch05/fig-5-1.png",
+      "srcVi": "/figs-vi/ch05/fig-5-1.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 5.1 Some traversal directions reflect a natural bias in the domain.",
+      "captionVi": "Hình 5.1 Một số chiều duyệt phản ánh xu hướng tự nhiên trong domain.",
+      "sha256En": "f7e06f2b1983769b27bdce26dbb082a2d7ee664b9eabcb0594a8db0031234630",
+      "sha256Vi": "f7e06f2b1983769b27bdce26dbb082a2d7ee664b9eabcb0594a8db0031234630"
+    },
+    "fig-5-3": {
+      "id": "fig-5-3",
+      "chapter": "ch05",
+      "pageUrl": "/ch05/associations",
+      "figCodes": [
+        "5.3"
+      ],
+      "srcEn": "/figs/ch05/fig-5-3.png",
+      "srcVi": "/figs-vi/ch05/fig-5-3.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 5.3",
+      "captionVi": "Hình 5.3 Sơ đồ tài khoản môi giới",
+      "sha256En": "770b32d3ff748295ff6442f329330bd92258baaeefb9644703d2debf2f1faa6f",
+      "sha256Vi": "770b32d3ff748295ff6442f329330bd92258baaeefb9644703d2debf2f1faa6f"
+    },
+    "fig-5-4": {
+      "id": "fig-5-4",
+      "chapter": "ch05",
+      "pageUrl": "/ch05/associations",
+      "figCodes": [
+        "5.4"
+      ],
+      "srcEn": "/figs/ch05/fig-5-4.png",
+      "srcVi": "/figs-vi/ch05/fig-5-4.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 5.4",
+      "captionVi": "Hình 5.4 Sơ đồ sau khi tinh chỉnh association",
+      "sha256En": "d41e9aa64479a16d8741c01b521f171b6e1bf0363756c79d8b804dd7ece1ec5d",
+      "sha256Vi": "d41e9aa64479a16d8741c01b521f171b6e1bf0363756c79d8b804dd7ece1ec5d"
+    },
+    "fig-5-5": {
+      "id": "fig-5-5",
+      "chapter": "ch05",
+      "pageUrl": "/ch05/entities-a-k-a-reference-objects",
+      "figCodes": [
+        "5.5"
+      ],
+      "srcEn": "/figs/ch05/fig-5-5.png",
+      "srcVi": "/figs-vi/ch05/fig-5-5.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 5.5 Attributes associated with identity stay with the ENTITY.",
+      "captionVi": "Hình 5.5 Các thuộc tính liên quan đến danh tính ở lại với ENTITY.",
+      "sha256En": "4f676b8eeaa35b6e6e4f3984734978e62ed7f4628e8b10587098d760456f0fd7",
+      "sha256Vi": "4f676b8eeaa35b6e6e4f3984734978e62ed7f4628e8b10587098d760456f0fd7"
+    },
+    "fig-6-2": {
+      "id": "fig-6-2",
+      "chapter": "ch06",
+      "pageUrl": "/ch06/aggregates",
+      "figCodes": [
+        "6.2"
+      ],
+      "srcEn": "/figs/ch06/fig-6-2.png",
+      "srcVi": "/figs-vi/ch06/fig-6-2.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 6.2 Local versus global identity and object references",
+      "captionVi": "Hình 6.2 Danh tính cục bộ và toàn cục, và các tham chiếu đối tượng",
+      "sha256En": "0b6290b549974ef30ba9ba18f8af100b93cc0b5c098992a304a6602acd6dff15",
+      "sha256Vi": "0b6290b549974ef30ba9ba18f8af100b93cc0b5c098992a304a6602acd6dff15"
+    },
+    "fig-6-3": {
+      "id": "fig-6-3",
+      "chapter": "ch06",
+      "pageUrl": "/ch06/aggregates",
+      "figCodes": [
+        "6.3"
+      ],
+      "srcEn": "/figs/ch06/fig-6-3.png",
+      "srcVi": "/figs-vi/ch06/fig-6-3.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 6.3 AGGREGATE invariants",
+      "captionVi": "Hình 6.3 Bất biến của AGGREGATE",
+      "sha256En": "a01edf6e5c8b55ca1a850a9f73005a1e8a2add292e1962ddd060f67abf70e56d",
+      "sha256Vi": "a01edf6e5c8b55ca1a850a9f73005a1e8a2add292e1962ddd060f67abf70e56d"
+    },
+    "fig-6-11": {
+      "id": "fig-6-11",
+      "chapter": "ch06",
+      "pageUrl": "/ch06/aggregates",
+      "figCodes": [
+        "6.11"
+      ],
+      "srcEn": "/figs/ch06/fig-6-11.png",
+      "srcVi": "/figs-vi/ch06/fig-6-11.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 6.11 Price is copied into Line Item. AGGREGATE invariant can now be enforced.",
+      "captionVi": "Hình 6.11 Giá được sao chép vào Line Item. Bất biến AGGREGATE giờ có thể được thực thi.",
+      "sha256En": "3aebf9f7312f63fc9c77eb101eefff938d6d82575c214f5afa3dbe3dd7e94ed2",
+      "sha256Vi": "3aebf9f7312f63fc9c77eb101eefff938d6d82575c214f5afa3dbe3dd7e94ed2"
+    },
+    "fig-6-12": {
+      "id": "fig-6-12",
+      "chapter": "ch06",
+      "pageUrl": "/ch06/factories",
+      "figCodes": [
+        "6.12"
+      ],
+      "srcEn": "/figs/ch06/fig-6-12.png",
+      "srcVi": "/figs-vi/ch06/fig-6-12.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 6.12 Basic interactions with a FACTORY",
+      "captionVi": "Hình 6.12 Các tương tác cơ bản với một FACTORY",
+      "sha256En": "a95ef2ab8b067020316e465f0c2023fc5e38cebced2eeb169186496f623ce666",
+      "sha256Vi": "a95ef2ab8b067020316e465f0c2023fc5e38cebced2eeb169186496f623ce666"
+    },
+    "fig-6-13": {
+      "id": "fig-6-13",
+      "chapter": "ch06",
+      "pageUrl": "/ch06/factories",
+      "figCodes": [
+        "6.13"
+      ],
+      "srcEn": "/figs/ch06/fig-6-13.png",
+      "srcVi": "/figs-vi/ch06/fig-6-13.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 6.13 A FACTORY METHOD encapsulates expansion of an AGGREGATE.",
+      "captionVi": "Hình 6.13 FACTORY METHOD đóng gói việc mở rộng một AGGREGATE.",
+      "sha256En": "4da800730d2ccb97da291b393f9bdcfdfb2c2acf6c088b4292e1ae84229c3cfa",
+      "sha256Vi": "4da800730d2ccb97da291b393f9bdcfdfb2c2acf6c088b4292e1ae84229c3cfa"
+    },
+    "fig-6-14": {
+      "id": "fig-6-14",
+      "chapter": "ch06",
+      "pageUrl": "/ch06/factories",
+      "figCodes": [
+        "6.14"
+      ],
+      "srcEn": "/figs/ch06/fig-6-14.png",
+      "srcVi": "/figs-vi/ch06/fig-6-14.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 6.14 A FACTORY METHOD spawns an ENTITY that is not part of the same AGGREGATE.",
+      "captionVi": "Hình 6.14 FACTORY METHOD sinh ra một ENTITY không thuộc cùng AGGREGATE.",
+      "sha256En": "b616e3e973c00f46bbc38c110bf5117f16f193038108194d0b15cd9a64b598c0",
+      "sha256Vi": "b616e3e973c00f46bbc38c110bf5117f16f193038108194d0b15cd9a64b598c0"
+    },
+    "fig-6-18": {
+      "id": "fig-6-18",
+      "chapter": "ch06",
+      "pageUrl": "/ch06/repositories",
+      "figCodes": [
+        "6.18"
+      ],
+      "srcEn": "/figs/ch06/fig-6-18.png",
+      "srcVi": "/figs-vi/ch06/fig-6-18.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 6.18 A REPOSITORY doing a search for a client",
+      "captionVi": "Hình 6.18 REPOSITORY thực hiện tìm kiếm cho client",
+      "sha256En": "538c4b746811036aa3631695d285313444ac7b505d632fbe2d9246094a1bde6e",
+      "sha256Vi": "538c4b746811036aa3631695d285313444ac7b505d632fbe2d9246094a1bde6e"
+    },
+    "fig-6-20": {
+      "id": "fig-6-20",
+      "chapter": "ch06",
+      "pageUrl": "/ch06/repositories",
+      "figCodes": [
+        "6.20"
+      ],
+      "srcEn": "/figs/ch06/fig-6-20.png",
+      "srcVi": "/figs-vi/ch06/fig-6-20.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 6.20 A flexible, declarative SPECIFICATION of search criteria in a sophisticated REPOSITORY",
+      "captionVi": "Hình 6.20 Đặc tả tiêu chí tìm kiếm dạng khai báo linh hoạt trong một REPOSITORY phức tạp",
+      "sha256En": "98d1c601d26d198a0677d8fb137856eb6d1ca00e705ab909eb69d143a601c1dc",
+      "sha256Vi": "98d1c601d26d198a0677d8fb137856eb6d1ca00e705ab909eb69d143a601c1dc"
+    },
+    "fig-6-19": {
+      "id": "fig-6-19",
+      "chapter": "ch06",
+      "pageUrl": "/ch06/repositories",
+      "figCodes": [
+        "6.19"
+      ],
+      "srcEn": "/figs/ch06/fig-6-19.png",
+      "srcVi": "/figs-vi/ch06/fig-6-19.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 6.19 Hard-coded queries in a simple REPOSITORY",
+      "captionVi": "Hình 6.19 Các truy vấn được viết cứng trong một REPOSITORY đơn giản",
+      "sha256En": "c472462704f173944d234618fa86fca992aad3ff2582cbdceca02751d8a6362c",
+      "sha256Vi": "c472462704f173944d234618fa86fca992aad3ff2582cbdceca02751d8a6362c"
+    },
+    "fig-6-21": {
+      "id": "fig-6-21",
+      "chapter": "ch06",
+      "pageUrl": "/ch06/repositories",
+      "figCodes": [
+        "6.21"
+      ],
+      "srcEn": "/figs/ch06/fig-6-21.png",
+      "srcVi": "/figs-vi/ch06/fig-6-21.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 6.21 The REPOSITORY encapsulates the underlying data store.",
+      "captionVi": "Hình 6.21 REPOSITORY đóng gói kho dữ liệu nền tảng bên dưới.",
+      "sha256En": "4599642bd9a2b273b19fedf7e6fde78f04704f5ff97f28cda65e601703c01237",
+      "sha256Vi": "4599642bd9a2b273b19fedf7e6fde78f04704f5ff97f28cda65e601703c01237"
+    },
+    "fig-6-23": {
+      "id": "fig-6-23",
+      "chapter": "ch06",
+      "pageUrl": "/ch06/repositories",
+      "figCodes": [
+        "6.23"
+      ],
+      "srcEn": "/figs/ch06/fig-6-23.png",
+      "srcVi": "/figs-vi/ch06/fig-6-23.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 6.23 A client uses a REPOSITORY to store a new object.",
+      "captionVi": "Hình 6.23 Client dùng REPOSITORY để lưu trữ một đối tượng mới.",
+      "sha256En": "d2ccd2aad4abf344d9d29dd61dab561ada0f74647d5b8655b8d95882cd45d889",
+      "sha256Vi": "d2ccd2aad4abf344d9d29dd61dab561ada0f74647d5b8655b8d95882cd45d889"
+    },
+    "fig-7-4": {
+      "id": "fig-7-4",
+      "chapter": "ch07",
+      "pageUrl": "/ch07/aggregate-boundaries",
+      "figCodes": [
+        "7.4"
+      ],
+      "srcEn": "/figs/ch07/fig-7-4.png",
+      "srcVi": "/figs-vi/ch07/fig-7-4.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 7.4 REPOSITORIES give access to selected AGGREGATE roots.",
+      "captionVi": "Hình 7.4 REPOSITORY cung cấp quyền truy cập vào các root AGGREGATE được chọn.",
+      "sha256En": "bccc9c60d6a9115bcb9455074ee27c22e29be8e1a7c296e128d2be349f9e14ad",
+      "sha256Vi": "bccc9c60d6a9115bcb9455074ee27c22e29be8e1a7c296e128d2be349f9e14ad"
+    },
+    "fig-7-9": {
+      "id": "fig-7-9",
+      "chapter": "ch07",
+      "pageUrl": "/ch07/introducing-a-new-feature-allocation-checking",
+      "figCodes": [
+        "7.9"
+      ],
+      "srcEn": "/figs/ch07/fig-7-9.png",
+      "srcVi": "/figs-vi/ch07/fig-7-9.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 7.9 Our Booking Application must use information from the Sales Management System and from our own domain REPOSITORIES.",
+      "captionVi": "Hình 7.9 Booking Application phải dùng thông tin từ Sales Management System và từ các REPOSITORY domain riêng.",
+      "sha256En": "52f2be9766d0db1b99aac1ca32d5e2cd5f59d0caa7d19408c4d907023794a00a",
+      "sha256Vi": "52f2be9766d0db1b99aac1ca32d5e2cd5f59d0caa7d19408c4d907023794a00a"
+    },
+    "fig-7-1": {
+      "id": "fig-7-1",
+      "chapter": "ch07",
+      "pageUrl": "/ch07/introducing-the-cargo-shipping-system",
+      "figCodes": [
+        "7.1"
+      ],
+      "srcEn": "/figs/ch07/fig-7-1.png",
+      "srcVi": "/figs-vi/ch07/fig-7-1.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 7.1 A class diagram representing a model of the shipping domain",
+      "captionVi": "Hình 7.1 Sơ đồ lớp biểu diễn một model của domain vận tải",
+      "sha256En": "b284cb63f58387bd96c334e7f05514dec462337f22fbcadc8bfa5cb3024adad0",
+      "sha256Vi": "b284cb63f58387bd96c334e7f05514dec462337f22fbcadc8bfa5cb3024adad0"
+    },
+    "fig-7-7": {
+      "id": "fig-7-7",
+      "chapter": "ch07",
+      "pageUrl": "/ch07/modules-in-the-shipping-model",
+      "figCodes": [
+        "7.7"
+      ],
+      "srcEn": "/figs/ch07/fig-7-7.png",
+      "srcVi": "/figs-vi/ch07/fig-7-7.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 7.7 These MODULES do not convey domain knowledge.",
+      "captionVi": "Hình 7.7 Các MODULE này không truyền đạt tri thức domain.",
+      "sha256En": "9c64759d81e097d5d670af0664715cb50a8a684bee22353f61646bbd77f38865",
+      "sha256Vi": "9c64759d81e097d5d670af0664715cb50a8a684bee22353f61646bbd77f38865"
+    },
+    "fig-7-7-b": {
+      "id": "fig-7-7-b",
+      "chapter": "ch07",
+      "pageUrl": "/ch07/modules-in-the-shipping-model",
+      "figCodes": [
+        "7.7B"
+      ],
+      "srcEn": "/figs/ch07/fig-7-7-b.png",
+      "srcVi": "/figs-vi/ch07/fig-7-7-b.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 7.7 shows a model neatly partitioned by a hypothetical enthusiastic reader of this book. This diagram is a variation on the infrastructure-driven packaging problem raised in Chapter 5. In this case, the objects have been grouped according to the pattern each follows. The result is that objects that conceptually have little relationship (low cohesion) are crammed together, and associations run willy-nilly between all the MODULES (high coupling). The packages tell a story, but it is not the story of shipping; it is the story of what the developer was reading at the time.",
+      "captionVi": "Hình 7.7 Cho thấy một model được phân chia gọn gàng bởi một độc giả giả định của cuốn sách này. Sơ đồ là biến thể của vấn đề đóng gói theo cơ sở hạ tầng (Chương 5). Các đối tượng được nhóm theo pattern, dẫn đến kết dính thấp và khớp nối cao giữa các MODULE.",
+      "sha256En": "0ea10fa33b0962a673dce02b108b6ffcc8813c2fc866f864e938ddd76df4928a",
+      "sha256Vi": "0ea10fa33b0962a673dce02b108b6ffcc8813c2fc866f864e938ddd76df4928a"
+    },
+    "fig-7-5": {
+      "id": "fig-7-5",
+      "chapter": "ch07",
+      "pageUrl": "/ch07/object-creation",
+      "figCodes": [
+        "7.5"
+      ],
+      "srcEn": "/figs/ch07/fig-7-5.png",
+      "srcVi": "/figs-vi/ch07/fig-7-5.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 7.5 Adding a Handling Event requires inserting it into a Delivery History.",
+      "captionVi": "Hình 7.5 Thêm một Handling Event yêu cầu chèn nó vào Delivery History.",
+      "sha256En": "8a5df79aacf6e77c35976cdc2b7ea0c50ffff27a82f07a3679f7fdded6944715",
+      "sha256Vi": "8a5df79aacf6e77c35976cdc2b7ea0c50ffff27a82f07a3679f7fdded6944715"
+    },
+    "fig-8-2": {
+      "id": "fig-8-2",
+      "chapter": "ch08",
+      "pageUrl": "/ch08/a-decent-model-and-yet",
+      "figCodes": [
+        "8.2"
+      ],
+      "srcEn": "/figs/ch08/fig-8-2.png",
+      "srcVi": "/figs-vi/ch08/fig-8-2.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 8.2",
+      "captionVi": "Hình 8.2",
+      "sha256En": "771e30226963f73695f9527da0c66665f6d9d59a0d20680577501ac00afee313",
+      "sha256Vi": "771e30226963f73695f9527da0c66665f6d9d59a0d20680577501ac00afee313"
+    },
+    "fig-8-1": {
+      "id": "fig-8-1",
+      "chapter": "ch08",
+      "pageUrl": "/ch08/a-decent-model-and-yet",
+      "figCodes": [
+        "8.1"
+      ],
+      "srcEn": "/figs/ch08/fig-8-1.png",
+      "srcVi": "/figs-vi/ch08/fig-8-1.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 8.1 A model that assumes lender shares are fixed",
+      "captionVi": "Hình 8.1 Một model giả định rằng phần sở hữu của người cho vay là cố định",
+      "sha256En": "aeff7c7fc04d50d493fd9db8f72b81a931c46bfcd384034dafff98f4394b9700",
+      "sha256Vi": "aeff7c7fc04d50d493fd9db8f72b81a931c46bfcd384034dafff98f4394b9700"
+    },
+    "fig-8-8": {
+      "id": "fig-8-8",
+      "chapter": "ch08",
+      "pageUrl": "/ch08/a-deeper-model",
+      "figCodes": [
+        "8.8"
+      ],
+      "srcEn": "/figs/ch08/fig-8-8.png",
+      "srcVi": "/figs-vi/ch08/fig-8-8.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 8.8 The Loan model using Share Pie",
+      "captionVi": "Hình 8.8 Model Loan dùng Share Pie",
+      "sha256En": "d55815d734daa40d6d4b3d60dceb0b98de796bb087e178c8ed9d4e7d86c0b58d",
+      "sha256Vi": "d55815d734daa40d6d4b3d60dceb0b98de796bb087e178c8ed9d4e7d86c0b58d"
+    },
+    "fig-8-5": {
+      "id": "fig-8-5",
+      "chapter": "ch08",
+      "pageUrl": "/ch08/the-breakthrough",
+      "figCodes": [
+        "8.5"
+      ],
+      "srcEn": "/figs/ch08/fig-8-5.png",
+      "srcVi": "/figs-vi/ch08/fig-8-5.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 8.5 Principal payments are always distributed proportional to shares in the outstanding Loan.",
+      "captionVi": "Hình 8.5 Các khoản trả gốc luôn được phân bổ theo tỉ lệ phần trong khoản Loan còn outstanding.",
+      "sha256En": "6a3fff69f8d4f61958295745ea6e2a7102189b021fa78cbea9ac0b01d2ac6316",
+      "sha256Vi": "6a3fff69f8d4f61958295745ea6e2a7102189b021fa78cbea9ac0b01d2ac6316"
+    },
+    "fig-8-6": {
+      "id": "fig-8-6",
+      "chapter": "ch08",
+      "pageUrl": "/ch08/the-breakthrough",
+      "figCodes": [
+        "8.6"
+      ],
+      "srcEn": "/figs/ch08/fig-8-6.png",
+      "srcVi": "/figs-vi/ch08/fig-8-6.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 8.6 Fee payments are always distributed proportionally to shares in the Facility.",
+      "captionVi": "Hình 8.6 Các khoản phí luôn được phân bổ theo tỉ lệ phần trong Facility.",
+      "sha256En": "082992ab8ad0cd5da49b614950edd3622d0e22d2811da5fef577beb2a1a8f995",
+      "sha256Vi": "082992ab8ad0cd5da49b614950edd3622d0e22d2811da5fef577beb2a1a8f995"
+    },
+    "fig-8-7": {
+      "id": "fig-8-7",
+      "chapter": "ch08",
+      "pageUrl": "/ch08/the-breakthrough",
+      "figCodes": [
+        "8.7"
+      ],
+      "srcEn": "/figs/ch08/fig-8-7.png",
+      "srcVi": "/figs-vi/ch08/fig-8-7.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 8.7 An abstract model of shares",
+      "captionVi": "Hình 8.7 Một model trừu tượng về các phần (share)",
+      "sha256En": "9cb2c4d218dc4c4dcbed8d5181f4f7324d14228af5223c9862e424dcc70cdfa4",
+      "sha256Vi": "9cb2c4d218dc4c4dcbed8d5181f4f7324d14228af5223c9862e424dcc70cdfa4"
+    },
+    "fig-9-15": {
+      "id": "fig-9-15",
+      "chapter": "ch09",
+      "pageUrl": "/ch09/applying-and-implementing-specification",
+      "figCodes": [
+        "9.15"
+      ],
+      "srcEn": "/figs/ch09/fig-9-15.png",
+      "srcVi": "/figs-vi/ch09/fig-9-15.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 9.15 The interaction between REPOSITORY and SPECIFICATION",
+      "captionVi": "Hình 9.15 Sự tương tác giữa REPOSITORY và SPECIFICATION",
+      "sha256En": "3fde73881f3c2b7a66432598b906c4e2acd251a9b7168d9e9d9bcba5913ff9d9",
+      "sha256Vi": "3fde73881f3c2b7a66432598b906c4e2acd251a9b7168d9e9d9bcba5913ff9d9"
+    },
+    "fig-9-16": {
+      "id": "fig-9-16",
+      "chapter": "ch09",
+      "pageUrl": "/ch09/applying-and-implementing-specification",
+      "figCodes": [
+        "9.16"
+      ],
+      "srcEn": "/figs/ch09/fig-9-16.png",
+      "srcVi": "/figs-vi/ch09/fig-9-16.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 9.16 A model for warehouse storage",
+      "captionVi": "Hình 9.16 Một model cho việc lưu kho",
+      "sha256En": "729564250a0b3095b15dfa88e3f1e2a75dc92155607560acdcda2b69401c76f8",
+      "sha256Vi": "729564250a0b3095b15dfa88e3f1e2a75dc92155607560acdcda2b69401c76f8"
+    },
+    "fig-9-1": {
+      "id": "fig-9-1",
+      "chapter": "ch09",
+      "pageUrl": "/ch09/digging-out-concepts",
+      "figCodes": [
+        "9.1"
+      ],
+      "srcEn": "/figs/ch09/fig-9-1.png",
+      "srcVi": "/figs-vi/ch09/fig-9-1.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 9.1",
+      "captionVi": "Hình 9.1",
+      "sha256En": "d5a491fa99eea13fef3771a76f3419d287ae76b4e8b208d0337498dc8e48dd49",
+      "sha256Vi": "d5a491fa99eea13fef3771a76f3419d287ae76b4e8b208d0337498dc8e48dd49"
+    },
+    "fig-9-3": {
+      "id": "fig-9-3",
+      "chapter": "ch09",
+      "pageUrl": "/ch09/digging-out-concepts",
+      "figCodes": [
+        "9.3"
+      ],
+      "srcEn": "/figs/ch09/fig-9-3.png",
+      "srcVi": "/figs-vi/ch09/fig-9-3.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 9.3",
+      "captionVi": "Hình 9.3",
+      "sha256En": "93da52a77475e895368f623f694a1156780d0e39a5d9476fb7edd38d1632713a",
+      "sha256Vi": "93da52a77475e895368f623f694a1156780d0e39a5d9476fb7edd38d1632713a"
+    },
+    "fig-9-4": {
+      "id": "fig-9-4",
+      "chapter": "ch09",
+      "pageUrl": "/ch09/digging-out-concepts",
+      "figCodes": [
+        "9.4"
+      ],
+      "srcEn": "/figs/ch09/fig-9-4.png",
+      "srcVi": "/figs-vi/ch09/fig-9-4.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 9.4 An awkward model",
+      "captionVi": "Hình 9.4 Một model còn lúng túng",
+      "sha256En": "d3cbc026d65e81d993eb122096d50a4933cfc41170944c2cdf745edf6dd114af",
+      "sha256Vi": "d3cbc026d65e81d993eb122096d50a4933cfc41170944c2cdf745edf6dd114af"
+    },
+    "fig-9-5": {
+      "id": "fig-9-5",
+      "chapter": "ch09",
+      "pageUrl": "/ch09/digging-out-concepts",
+      "figCodes": [
+        "9.5"
+      ],
+      "srcEn": "/figs/ch09/fig-9-5.png",
+      "srcVi": "/figs-vi/ch09/fig-9-5.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 9.5",
+      "captionVi": "Hình 9.5",
+      "sha256En": "61d517bd275fd48d5420251746c5414ff874b3c1850458e872849edb2154ca93",
+      "sha256Vi": "61d517bd275fd48d5420251746c5414ff874b3c1850458e872849edb2154ca93"
+    },
+    "fig-9-7": {
+      "id": "fig-9-7",
+      "chapter": "ch09",
+      "pageUrl": "/ch09/digging-out-concepts",
+      "figCodes": [
+        "9.7"
+      ],
+      "srcEn": "/figs/ch09/fig-9-7.png",
+      "srcVi": "/figs-vi/ch09/fig-9-7.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 9.7",
+      "captionVi": "Hình 9.7",
+      "sha256En": "1caccb85be3acc1dcda8be6f116467cd6075f9edcce0584db97c74aa0041d287",
+      "sha256Vi": "1caccb85be3acc1dcda8be6f116467cd6075f9edcce0584db97c74aa0041d287"
+    },
+    "fig-9-6": {
+      "id": "fig-9-6",
+      "chapter": "ch09",
+      "pageUrl": "/ch09/digging-out-concepts",
+      "figCodes": [
+        "9.6"
+      ],
+      "srcEn": "/figs/ch09/fig-9-6.png",
+      "srcVi": "/figs-vi/ch09/fig-9-6.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 9.6",
+      "captionVi": "Hình 9.6",
+      "sha256En": "381a903ffe45a2ba36c8cb30470899d31640532a3c2adea6456bc71c4c94315c",
+      "sha256Vi": "381a903ffe45a2ba36c8cb30470899d31640532a3c2adea6456bc71c4c94315c"
+    },
+    "fig-9-9": {
+      "id": "fig-9-9",
+      "chapter": "ch09",
+      "pageUrl": "/ch09/digging-out-concepts",
+      "figCodes": [
+        "9.9"
+      ],
+      "srcEn": "/figs/ch09/fig-9-9.png",
+      "srcVi": "/figs-vi/ch09/fig-9-9.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 9.9 A somewhat deeper model based on book learning",
+      "captionVi": "Hình 9.9 Một model sâu hơn đôi chút dựa trên học từ sách",
+      "sha256En": "2034f71c67e432a9415f71c7cfff781ed6c0e9aef78aeb6ced5cbca7ecbe4916",
+      "sha256Vi": "2034f71c67e432a9415f71c7cfff781ed6c0e9aef78aeb6ced5cbca7ecbe4916"
+    },
+    "fig-10-13": {
+      "id": "fig-10-13",
+      "chapter": "ch10",
+      "pageUrl": "/ch10/conceptual-contours",
+      "figCodes": [
+        "10.13"
+      ],
+      "srcEn": "/figs/ch10/fig-10-13.png",
+      "srcVi": "/figs-vi/ch10/fig-10-13.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 10.13",
+      "captionVi": "Hình 10.13",
+      "sha256En": "5c26b6c17f85b20e3fdd531b397a28c2cc69ceb47b103d45d5da44911aea48f2",
+      "sha256Vi": "5c26b6c17f85b20e3fdd531b397a28c2cc69ceb47b103d45d5da44911aea48f2"
+    },
+    "fig-10-12": {
+      "id": "fig-10-12",
+      "chapter": "ch10",
+      "pageUrl": "/ch10/conceptual-contours",
+      "figCodes": [
+        "10.12"
+      ],
+      "srcEn": "/figs/ch10/fig-10-12.png",
+      "srcVi": "/figs-vi/ch10/fig-10-12.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 10.12 This model accommodates adding new kinds of Accrual Schedules.",
+      "captionVi": "Hình 10.12 Model này dung nạp việc thêm các loại Accrual Schedule mới.",
+      "sha256En": "665464eee8dc7ea7d99af6bc48e2813d924915d869daa0d31166463815faa116",
+      "sha256Vi": "665464eee8dc7ea7d99af6bc48e2813d924915d869daa0d31166463815faa116"
+    },
+    "fig-10-15": {
+      "id": "fig-10-15",
+      "chapter": "ch10",
+      "pageUrl": "/ch10/declarative-design",
+      "figCodes": [
+        "10.15"
+      ],
+      "srcEn": "/figs/ch10/fig-10-15.png",
+      "srcVi": "/figs-vi/ch10/fig-10-15.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 10.15 The SPECIFICATION for a gasoline container has been tightened.",
+      "captionVi": "Hình 10.15 SPECIFICATION cho container xăng đã bị siết chặt.",
+      "sha256En": "def62ca8dac25cc6cddad3309d9990194f171bc203a01880bd9e583d54ba8cad",
+      "sha256Vi": "def62ca8dac25cc6cddad3309d9990194f171bc203a01880bd9e583d54ba8cad"
+    },
+    "fig-10-17": {
+      "id": "fig-10-17",
+      "chapter": "ch10",
+      "pageUrl": "/ch10/integrating-the-patterns-shares-math",
+      "figCodes": [
+        "10.17"
+      ],
+      "srcEn": "/figs/ch10/fig-10-17.png",
+      "srcVi": "/figs-vi/ch10/fig-10-17.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 10.17",
+      "captionVi": "Hình 10.17",
+      "sha256En": "13e5f2ecf0a9755d0187b55ae5a75840861d417e37c4292ae63091d5be3bf7a0",
+      "sha256Vi": "13e5f2ecf0a9755d0187b55ae5a75840861d417e37c4292ae63091d5be3bf7a0"
+    },
+    "fig-10-18": {
+      "id": "fig-10-18",
+      "chapter": "ch10",
+      "pageUrl": "/ch10/integrating-the-patterns-shares-math",
+      "figCodes": [
+        "10.18"
+      ],
+      "srcEn": "/figs/ch10/fig-10-18.png",
+      "srcVi": "/figs-vi/ch10/fig-10-18.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 10.18",
+      "captionVi": "Hình 10.18",
+      "sha256En": "ea2a01c8e7644c993a86497e88aca34def22841374e4d3c885ba390fc4078a77",
+      "sha256Vi": "ea2a01c8e7644c993a86497e88aca34def22841374e4d3c885ba390fc4078a77"
+    },
+    "fig-10-20": {
+      "id": "fig-10-20",
+      "chapter": "ch10",
+      "pageUrl": "/ch10/integrating-the-patterns-shares-math",
+      "figCodes": [
+        "10.20"
+      ],
+      "srcEn": "/figs/ch10/fig-10-20.png",
+      "srcVi": "/figs-vi/ch10/fig-10-20.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 10.20",
+      "captionVi": "Hình 10.20",
+      "sha256En": "e24e841308b7bc53b6c248bd6486f28556c3b5c3b93e7fd40385bf1f0e38f930",
+      "sha256Vi": "e24e841308b7bc53b6c248bd6486f28556c3b5c3b93e7fd40385bf1f0e38f930"
+    },
+    "fig-10-2": {
+      "id": "fig-10-2",
+      "chapter": "ch10",
+      "pageUrl": "/ch10/intention-revealing-interfaces",
+      "figCodes": [
+        "10.2"
+      ],
+      "srcEn": "/figs/ch10/fig-10-2.png",
+      "srcVi": "/figs-vi/ch10/fig-10-2.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 10.2",
+      "captionVi": "Hình 10.2",
+      "sha256En": "569c150ab3d03e77d58d77bf0f1a2b3f19df40eebc3d80488475c87608731e77",
+      "sha256Vi": "569c150ab3d03e77d58d77bf0f1a2b3f19df40eebc3d80488475c87608731e77"
+    },
+    "fig-10-3": {
+      "id": "fig-10-3",
+      "chapter": "ch10",
+      "pageUrl": "/ch10/intention-revealing-interfaces",
+      "figCodes": [
+        "10.3"
+      ],
+      "srcEn": "/figs/ch10/fig-10-3.png",
+      "srcVi": "/figs-vi/ch10/fig-10-3.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 10.3",
+      "captionVi": "Hình 10.3",
+      "sha256En": "8dea7c0ee9b16d564b03885fd658789fcbd334ea68acf770e2a599312b134f5f",
+      "sha256Vi": "8dea7c0ee9b16d564b03885fd658789fcbd334ea68acf770e2a599312b134f5f"
+    },
+    "fig-10-5": {
+      "id": "fig-10-5",
+      "chapter": "ch10",
+      "pageUrl": "/ch10/side-effect-free-functions",
+      "figCodes": [
+        "10.5"
+      ],
+      "srcEn": "/figs/ch10/fig-10-5.png",
+      "srcVi": "/figs-vi/ch10/fig-10-5.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 10.5 The side effects of the mixIn() method",
+      "captionVi": "Hình 10.5 Các side effect của method mixIn()",
+      "sha256En": "cb6711ea70d84de6fad82270a19910903fa1b7d2a64b00e498f6d20737353193",
+      "sha256Vi": "cb6711ea70d84de6fad82270a19910903fa1b7d2a64b00e498f6d20737353193"
+    },
+    "fig-10-6": {
+      "id": "fig-10-6",
+      "chapter": "ch10",
+      "pageUrl": "/ch10/side-effect-free-functions",
+      "figCodes": [
+        "10.6"
+      ],
+      "srcEn": "/figs/ch10/fig-10-6.png",
+      "srcVi": "/figs-vi/ch10/fig-10-6.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 10.6",
+      "captionVi": "Hình 10.6",
+      "sha256En": "6223a911eaca27204cdbac60f3f29ed7b06e70e143609493a188aaa831f6e4af",
+      "sha256Vi": "6223a911eaca27204cdbac60f3f29ed7b06e70e143609493a188aaa831f6e4af"
+    },
+    "fig-10-7": {
+      "id": "fig-10-7",
+      "chapter": "ch10",
+      "pageUrl": "/ch10/side-effect-free-functions",
+      "figCodes": [
+        "10.7"
+      ],
+      "srcEn": "/figs/ch10/fig-10-7.png",
+      "srcVi": "/figs-vi/ch10/fig-10-7.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 10.7",
+      "captionVi": "Hình 10.7",
+      "sha256En": "80b429256f348caca6737a86c16a49c790c7f413a4d7e8ae35e54d50aaaa64ac",
+      "sha256Vi": "80b429256f348caca6737a86c16a49c790c7f413a4d7e8ae35e54d50aaaa64ac"
+    },
+    "fig-10-8": {
+      "id": "fig-10-8",
+      "chapter": "ch10",
+      "pageUrl": "/ch10/side-effect-free-functions",
+      "figCodes": [
+        "10.8"
+      ],
+      "srcEn": "/figs/ch10/fig-10-8.png",
+      "srcVi": "/figs-vi/ch10/fig-10-8.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 10.8",
+      "captionVi": "Hình 10.8",
+      "sha256En": "bd8b8d418cd6cf1e9ea1b4e69244cdc2bad4201b6b20c3a3037b11106f7e577c",
+      "sha256Vi": "bd8b8d418cd6cf1e9ea1b4e69244cdc2bad4201b6b20c3a3037b11106f7e577c"
+    },
+    "fig-11-3": {
+      "id": "fig-11-3",
+      "chapter": "ch11",
+      "pageUrl": "/ch11/accounting-models-in-analysis-patterns",
+      "figCodes": [
+        "11.3"
+      ],
+      "srcEn": "/figs/ch11/fig-11-3.png",
+      "srcVi": "/figs-vi/ch11/fig-11-3.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 11.3 A transaction model",
+      "captionVi": "Hình 11.3 Một model giao dịch",
+      "sha256En": "10d7fb360b8c743aa836a7ea13ae8d26d5f1363222bf17886491cc14a6f7fbc2",
+      "sha256Vi": "10d7fb360b8c743aa836a7ea13ae8d26d5f1363222bf17886491cc14a6f7fbc2"
+    },
+    "fig-11-2": {
+      "id": "fig-11-2",
+      "chapter": "ch11",
+      "pageUrl": "/ch11/accounting-models-in-analysis-patterns",
+      "figCodes": [
+        "11.2"
+      ],
+      "srcEn": "/figs/ch11/fig-11-2.png",
+      "srcVi": "/figs-vi/ch11/fig-11-2.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 11.2 A basic accounting",
+      "captionVi": "Hình 11.2 Một model kế toán cơ bản",
+      "sha256En": "7719d982bd77f63c8e40b4036b2a1c4232ec11e8a5cbf3322cbe27c07cf860b6",
+      "sha256Vi": "7719d982bd77f63c8e40b4036b2a1c4232ec11e8a5cbf3322cbe27c07cf860b6"
+    },
+    "fig-11-4": {
+      "id": "fig-11-4",
+      "chapter": "ch11",
+      "pageUrl": "/ch11/accounting-models-in-analysis-patterns",
+      "figCodes": [
+        "11.4"
+      ],
+      "srcEn": "/figs/ch11/fig-11-4.png",
+      "srcVi": "/figs-vi/ch11/fig-11-4.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 11.4 The new model proposal",
+      "captionVi": "Hình 11.4 Đề xuất model mới",
+      "sha256En": "7b82029cb2cb82864d4ab2b569b79e4fb99310ef554430ae603e5ba53e099d23",
+      "sha256Vi": "7b82029cb2cb82864d4ab2b569b79e4fb99310ef554430ae603e5ba53e099d23"
+    },
+    "fig-11-5": {
+      "id": "fig-11-5",
+      "chapter": "ch11",
+      "pageUrl": "/ch11/accounting-models-in-analysis-patterns",
+      "figCodes": [
+        "11.5"
+      ],
+      "srcEn": "/figs/ch11/fig-11-5.png",
+      "srcVi": "/figs-vi/ch11/fig-11-5.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 11.5 Original class diagram, accruals separated from payment",
+      "captionVi": "Hình 11.5 Sơ đồ lớp gốc, accrual tách khỏi thanh toán",
+      "sha256En": "7684a962a5c173afd836716cc380469be5311b98a2f03aa70515cb99c2105612",
+      "sha256Vi": "7684a962a5c173afd836716cc380469be5311b98a2f03aa70515cb99c2105612"
+    },
+    "fig-11-6": {
+      "id": "fig-11-6",
+      "chapter": "ch11",
+      "pageUrl": "/ch11/accounting-models-in-analysis-patterns",
+      "figCodes": [
+        "11.6"
+      ],
+      "srcEn": "/figs/ch11/fig-11-6.png",
+      "srcVi": "/figs-vi/ch11/fig-11-6.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 11.6 The account-based diagram, without Transaction",
+      "captionVi": "Hình 11.6 Sơ đồ theo Account, không còn Transaction",
+      "sha256En": "9589ecf8e843cd2a51a4239733a15838e25bd4b9992347133ddda1fc1668149e",
+      "sha256Vi": "9589ecf8e843cd2a51a4239733a15838e25bd4b9992347133ddda1fc1668149e"
+    },
+    "fig-11-7": {
+      "id": "fig-11-7",
+      "chapter": "ch11",
+      "pageUrl": "/ch11/accounting-models-in-analysis-patterns",
+      "figCodes": [
+        "11.7"
+      ],
+      "srcEn": "/figs/ch11/fig-11-7.png",
+      "srcVi": "/figs-vi/ch11/fig-11-7.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 11.7 The class diagram after the implementation",
+      "captionVi": "Hình 11.7 Sơ đồ lớp sau khi cài đặt",
+      "sha256En": "4a6e728cb66bdaf9709aceea2979821c8c7f0ca7bd011f238dfa29fffe07f3e2",
+      "sha256Vi": "4a6e728cb66bdaf9709aceea2979821c8c7f0ca7bd011f238dfa29fffe07f3e2"
+    },
+    "fig-11-8": {
+      "id": "fig-11-8",
+      "chapter": "ch11",
+      "pageUrl": "/ch11/insight-into-the-nightly-batch",
+      "figCodes": [
+        "11.8"
+      ],
+      "srcEn": "/figs/ch11/fig-11-8.png",
+      "srcVi": "/figs-vi/ch11/fig-11-8.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 11.8 The class diagram of the basic posting rule",
+      "captionVi": "Hình 11.8 Sơ đồ lớp của posting rule cơ bản",
+      "sha256En": "1f497c05610d00315d7ae20ee90f9caf4f3ab1513f27707fc0c30ddda148da04",
+      "sha256Vi": "1f497c05610d00315d7ae20ee90f9caf4f3ab1513f27707fc0c30ddda148da04"
+    },
+    "fig-11-9": {
+      "id": "fig-11-9",
+      "chapter": "ch11",
+      "pageUrl": "/ch11/insight-into-the-nightly-batch",
+      "figCodes": [
+        "11.9"
+      ],
+      "srcEn": "/figs/ch11/fig-11-9.png",
+      "srcVi": "/figs-vi/ch11/fig-11-9.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 11.9 A shot at using Posting Rules in the batch",
+      "captionVi": "Hình 11.9 Một phương án dùng Posting Rules trong batch",
+      "sha256En": "db010de8f18a0dd09e753324f6bcd2aaef30fe5039814d8cca901ccaaf22e4f6",
+      "sha256Vi": "db010de8f18a0dd09e753324f6bcd2aaef30fe5039814d8cca901ccaaf22e4f6"
+    },
+    "fig-11-11": {
+      "id": "fig-11-11",
+      "chapter": "ch11",
+      "pageUrl": "/ch11/insight-into-the-nightly-batch",
+      "figCodes": [
+        "11.11"
+      ],
+      "srcEn": "/figs/ch11/fig-11-11.png",
+      "srcVi": "/figs-vi/ch11/fig-11-11.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 11.11 Sequence diagram showing rule firing",
+      "captionVi": "Hình 11.11 Sơ đồ tuần tự thể hiện việc kích hoạt quy tắc",
+      "sha256En": "9a4fafc6bc206d643de2017eb44d61b8051e6f44cb5524b5c406c55db63e287f",
+      "sha256Vi": "9a4fafc6bc206d643de2017eb44d61b8051e6f44cb5524b5c406c55db63e287f"
+    },
+    "fig-12-3": {
+      "id": "fig-12-3",
+      "chapter": "ch12",
+      "pageUrl": "/ch12/composite",
+      "figCodes": [
+        "12.3"
+      ],
+      "srcEn": "/figs/ch12/fig-12-3.png",
+      "srcVi": "/figs-vi/ch12/fig-12-3.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 12.3 A schematic of a \"route\" made up of \"legs\"",
+      "captionVi": "Hình 12.3 Sơ đồ nguyên tắc của một \"lộ trình\" ghép từ các \"chặng\"",
+      "sha256En": "0e2d832550ef8f5c2db2867a94e7fcb28445e3e3defc2f7319f80e085b562037",
+      "sha256Vi": "0e2d832550ef8f5c2db2867a94e7fcb28445e3e3defc2f7319f80e085b562037"
+    },
+    "fig-12-4": {
+      "id": "fig-12-4",
+      "chapter": "ch12",
+      "pageUrl": "/ch12/composite",
+      "figCodes": [
+        "12.4"
+      ],
+      "srcEn": "/figs/ch12/fig-12-4.png",
+      "srcVi": "/figs-vi/ch12/fig-12-4.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 12.4 A class diagram of a Route made up of Legs",
+      "captionVi": "Hình 12.4 Sơ đồ lớp của Route ghép từ các Leg",
+      "sha256En": "14adce98b2bcf678a59976f59241cbd5a28a76aaf43edac96620325340ffa686",
+      "sha256Vi": "14adce98b2bcf678a59976f59241cbd5a28a76aaf43edac96620325340ffa686"
+    },
+    "fig-12-5": {
+      "id": "fig-12-5",
+      "chapter": "ch12",
+      "pageUrl": "/ch12/composite",
+      "figCodes": [
+        "12.5"
+      ],
+      "srcEn": "/figs/ch12/fig-12-5.png",
+      "srcVi": "/figs-vi/ch12/fig-12-5.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 12.5 The developers' conception of a route",
+      "captionVi": "Hình 12.5 Quan niệm về lộ trình của các nhà phát triển",
+      "sha256En": "342a6ccd6b4bc666064edf30f845e98b3bf0bcfba54e60254bed67172dab9c0a",
+      "sha256Vi": "342a6ccd6b4bc666064edf30f845e98b3bf0bcfba54e60254bed67172dab9c0a"
+    },
+    "fig-12-6": {
+      "id": "fig-12-6",
+      "chapter": "ch12",
+      "pageUrl": "/ch12/composite",
+      "figCodes": [
+        "12.6"
+      ],
+      "srcEn": "/figs/ch12/fig-12-6.png",
+      "srcVi": "/figs-vi/ch12/fig-12-6.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 12.6 The business experts' conception of a route",
+      "captionVi": "Hình 12.6 Quan niệm về lộ trình của các chuyên gia nghiệp vụ",
+      "sha256En": "c506d4cc6b3366cc0706e6f71ea7a6e34a8c275662da2e071f8665d9166c8075",
+      "sha256Vi": "c506d4cc6b3366cc0706e6f71ea7a6e34a8c275662da2e071f8665d9166c8075"
+    },
+    "fig-12-7": {
+      "id": "fig-12-7",
+      "chapter": "ch12",
+      "pageUrl": "/ch12/composite",
+      "figCodes": [
+        "12.7"
+      ],
+      "srcEn": "/figs/ch12/fig-12-7.png",
+      "srcVi": "/figs-vi/ch12/fig-12-7.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 12.7 The elaborated class diagram of Route",
+      "captionVi": "Hình 12.7 Sơ đồ lớp hoàn chỉnh của Route",
+      "sha256En": "37769a5e20f9d1641bcad11146d4c4aa85a126f1e0baba3fc4b4daea02a2db70",
+      "sha256Vi": "37769a5e20f9d1641bcad11146d4c4aa85a126f1e0baba3fc4b4daea02a2db70"
+    },
+    "fig-12-1": {
+      "id": "fig-12-1",
+      "chapter": "ch12",
+      "pageUrl": "/ch12/strategy-a-k-a-policy",
+      "figCodes": [
+        "12.1"
+      ],
+      "srcEn": "/figs/ch12/fig-12-1.png",
+      "srcVi": "/figs-vi/ch12/fig-12-1.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 12.1 A SERVICE interface with options will need conditional logic.",
+      "captionVi": "Hình 12.1 Một interface SERVICE có các tùy chọn sẽ cần logic điều kiện.",
+      "sha256En": "a58b4224cad61480f1562015d7d477e72e84260518c41fd44c5952bd70225e8b",
+      "sha256Vi": "a58b4224cad61480f1562015d7d477e72e84260518c41fd44c5952bd70225e8b"
+    },
+    "fig-12-2": {
+      "id": "fig-12-2",
+      "chapter": "ch12",
+      "pageUrl": "/ch12/strategy-a-k-a-policy",
+      "figCodes": [
+        "12.2"
+      ],
+      "srcEn": "/figs/ch12/fig-12-2.png",
+      "srcVi": "/figs-vi/ch12/fig-12-2.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 12.2 Options determined by choice of STRATEGY (POLICY) passed as argument",
+      "captionVi": "Hình 12.2 Các lựa chọn được quyết định bởi STRATEGY (POLICY) được truyền vào như tham số",
+      "sha256En": "accc070c3a9300a0b11a42f31f650ab1548f418ea05ed7fc2dd51dfc22472bb2",
+      "sha256Vi": "accc070c3a9300a0b11a42f31f650ab1548f418ea05ed7fc2dd51dfc22472bb2"
+    },
+    "fig-14-8": {
+      "id": "fig-14-8",
+      "chapter": "ch14",
+      "pageUrl": "/ch14/anticorruption-layer",
+      "figCodes": [
+        "14.8"
+      ],
+      "srcEn": "/figs/ch14/fig-14-8.png",
+      "srcVi": "/figs-vi/ch14/fig-14-8.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 14.8 The structure of an ANTICORRUPTION LAYER",
+      "captionVi": "Hình 14.8 Cấu trúc của một ANTICORRUPTION LAYER",
+      "sha256En": "84b2302f6654e8af410e793a343e15286260910298a58e0ba38fa7965badf998",
+      "sha256Vi": "84b2302f6654e8af410e793a343e15286260910298a58e0ba38fa7965badf998"
+    },
+    "fig-14-4": {
+      "id": "fig-14-4",
+      "chapter": "ch14",
+      "pageUrl": "/ch14/context-map",
+      "figCodes": [
+        "14.4"
+      ],
+      "srcEn": "/figs/ch14/fig-14-4.png",
+      "srcVi": "/figs-vi/ch14/fig-14-4.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 14.4 Translation of a query to the Network Traversal Service",
+      "captionVi": "Hình 14.4 (chưa dịch) Translation of a query to the Network Traversal Service",
+      "sha256En": "2155ce07e796145dec30f363af346118933c057ac799b8a697a9584fed839815",
+      "sha256Vi": "2155ce07e796145dec30f363af346118933c057ac799b8a697a9584fed839815"
+    },
+    "fig-14-5": {
+      "id": "fig-14-5",
+      "chapter": "ch14",
+      "pageUrl": "/ch14/context-map",
+      "figCodes": [
+        "14.5"
+      ],
+      "srcEn": "/figs/ch14/fig-14-5.png",
+      "srcVi": "/figs-vi/ch14/fig-14-5.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 14.5 Translation of a route found by the Network Traversal Service",
+      "captionVi": "Hình 14.5 (chưa dịch) Translation of a route found by the Network Traversal Service",
+      "sha256En": "4429090620f02104037692a53129586c9a98f1d4eb2def9b89c00c1e4ec6ceb9",
+      "sha256Vi": "4429090620f02104037692a53129586c9a98f1d4eb2def9b89c00c1e4ec6ceb9"
+    },
+    "fig-14-6": {
+      "id": "fig-14-6",
+      "chapter": "ch14",
+      "pageUrl": "/ch14/context-map",
+      "figCodes": [
+        "14.6"
+      ],
+      "srcEn": "/figs/ch14/fig-14-6.png",
+      "srcVi": "/figs-vi/ch14/fig-14-6.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 14.6 A two-way translator",
+      "captionVi": "Hình 14.6 (chưa dịch) A two-way translator",
+      "sha256En": "1d5aa0a022040f90eabefeaec7a1702732463b540f2688a161e5d2c2b2716b4c",
+      "sha256Vi": "1d5aa0a022040f90eabefeaec7a1702732463b540f2688a161e5d2c2b2716b4c"
+    },
+    "fig-14-7": {
+      "id": "fig-14-7",
+      "chapter": "ch14",
+      "pageUrl": "/ch14/context-map",
+      "figCodes": [
+        "14.7"
+      ],
+      "srcEn": "/figs/ch14/fig-14-7.png",
+      "srcVi": "/figs-vi/ch14/fig-14-7.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 14.7",
+      "captionVi": "Hình 14.7 (chưa dịch)",
+      "sha256En": "0e454d55c0bd12bc46f2bec42cccb1e729c22c2a4609131493a78fbcaaa320be",
+      "sha256Vi": "0e454d55c0bd12bc46f2bec42cccb1e729c22c2a4609131493a78fbcaaa320be"
+    },
+    "fig-14-9": {
+      "id": "fig-14-9",
+      "chapter": "ch14",
+      "pageUrl": "/ch14/unifying-an-elephant",
+      "figCodes": [
+        "14.9"
+      ],
+      "srcEn": "/figs/ch14/fig-14-9.png",
+      "srcVi": "/figs-vi/ch14/fig-14-9.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 14.9 Four contexts: no integration",
+      "captionVi": "Hình 14.9 Bốn context: không tích hợp",
+      "sha256En": "b992a26c6cf6ccfb185580a5a9cd2350f47bafc9350dceeae1489faf1bc83165",
+      "sha256Vi": "b992a26c6cf6ccfb185580a5a9cd2350f47bafc9350dceeae1489faf1bc83165"
+    },
+    "fig-14-10": {
+      "id": "fig-14-10",
+      "chapter": "ch14",
+      "pageUrl": "/ch14/unifying-an-elephant",
+      "figCodes": [
+        "14.10"
+      ],
+      "srcEn": "/figs/ch14/fig-14-10.png",
+      "srcVi": "/figs-vi/ch14/fig-14-10.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 14.10 Four contexts: minimal integration",
+      "captionVi": "Hình 14.10 Bốn context: tích hợp tối thiểu",
+      "sha256En": "2165457feb7ab729b80701e052458feedb2066e7db6c9dcd755c65574ff99113",
+      "sha256Vi": "2165457feb7ab729b80701e052458feedb2066e7db6c9dcd755c65574ff99113"
+    },
+    "fig-14-11": {
+      "id": "fig-14-11",
+      "chapter": "ch14",
+      "pageUrl": "/ch14/unifying-an-elephant",
+      "figCodes": [
+        "14.11"
+      ],
+      "srcEn": "/figs/ch14/fig-14-11.png",
+      "srcVi": "/figs-vi/ch14/fig-14-11.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 14.11 One context: crude integration",
+      "captionVi": "Hình 14.11 Một context: tích hợp thô sơ",
+      "sha256En": "29eb2d7c33b5e044c1b201c1da421a3ff5944fce31b6f45a629a354c3d105e00",
+      "sha256Vi": "29eb2d7c33b5e044c1b201c1da421a3ff5944fce31b6f45a629a354c3d105e00"
+    },
+    "fig-15-1": {
+      "id": "fig-15-1",
+      "chapter": "ch15",
+      "pageUrl": "/ch15/chapter-intro",
+      "figCodes": [
+        "15.1"
+      ],
+      "srcEn": "/figs/ch15/fig-15-1.png",
+      "srcVi": "/figs-vi/ch15/fig-15-1.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 15.1 A navigation map for strategic distillation",
+      "captionVi": "Hình 15.1 Một bản đồ dẫn đường cho việc chưng cất chiến lược",
+      "sha256En": "1f269fd872f7673dc4c6cb051ad85222508427e3a0055a8c57cd33f1838fab36",
+      "sha256Vi": "1f269fd872f7673dc4c6cb051ad85222508427e3a0055a8c57cd33f1838fab36"
+    },
+    "fig-15-3": {
+      "id": "fig-15-3",
+      "chapter": "ch15",
+      "pageUrl": "/ch15/segregated-core",
+      "figCodes": [
+        "15.3"
+      ],
+      "srcEn": "/figs/ch15/fig-15-3.png",
+      "srcVi": "/figs-vi/ch15/fig-15-3.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 15.3 Reliable delivery in adherence with customer requirements is the core goal of this project.",
+      "captionVi": "Hình 15.3 Giao hàng tin cậy đúng yêu cầu khách hàng là mục tiêu lõi của dự án này.",
+      "sha256En": "99a6d3ad68ede8489c9dce0553b5f5511f55727b9afa42f0d061f3e488cc3b2c",
+      "sha256Vi": "99a6d3ad68ede8489c9dce0553b5f5511f55727b9afa42f0d061f3e488cc3b2c"
+    },
+    "fig-15-4": {
+      "id": "fig-15-4",
+      "chapter": "ch15",
+      "pageUrl": "/ch15/segregated-core",
+      "figCodes": [
+        "15.4"
+      ],
+      "srcEn": "/figs/ch15/fig-15-4.png",
+      "srcVi": "/figs-vi/ch15/fig-15-4.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 15.4 Meaningful MODULES for non-CORE subdomains follow after the SEGREGATED CORE is complete.",
+      "captionVi": "Hình 15.4 Các MODULE có nghĩa cho các subdomain không thuộc CORE đến sau khi SEGREGATED CORE hoàn tất.",
+      "sha256En": "4264e2d38337d7eb9dcb22dfd2fb91f1f494e92a56c0d4538385959ddd9453ff",
+      "sha256Vi": "4264e2d38337d7eb9dcb22dfd2fb91f1f494e92a56c0d4538385959ddd9453ff"
+    },
+    "fig-16-15": {
+      "id": "fig-16-15",
+      "chapter": "ch16",
+      "pageUrl": "/ch16/knowledge-level",
+      "figCodes": [
+        "16.15"
+      ],
+      "srcEn": "/figs/ch16/fig-16-15.png",
+      "srcVi": "/figs-vi/ch16/fig-16-15.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 16.15 The old model, overconstrained for new requirements",
+      "captionVi": "Hình 16.15 Model cũ, bị ràng buộc quá mức cho các yêu cầu mới",
+      "sha256En": "e8aaf2fa5ba2ce2698049b46949374499fa634d9ba3f6a0d7495e7b724510b1d",
+      "sha256Vi": "e8aaf2fa5ba2ce2698049b46949374499fa634d9ba3f6a0d7495e7b724510b1d"
+    },
+    "fig-16-16": {
+      "id": "fig-16-16",
+      "chapter": "ch16",
+      "pageUrl": "/ch16/knowledge-level",
+      "figCodes": [
+        "16.16"
+      ],
+      "srcEn": "/figs/ch16/fig-16-16.png",
+      "srcVi": "/figs-vi/ch16/fig-16-16.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 16.16 Some employees represented using the old model",
+      "captionVi": "Hình 16.16 Một số nhân viên được biểu diễn bằng model cũ",
+      "sha256En": "3d902c348404bb5943290f36969b547dfeab3969e4aa68bedbf9819e102d924b",
+      "sha256Vi": "3d902c348404bb5943290f36969b547dfeab3969e4aa68bedbf9819e102d924b"
+    },
+    "fig-16-19": {
+      "id": "fig-16-19",
+      "chapter": "ch16",
+      "pageUrl": "/ch16/knowledge-level",
+      "figCodes": [
+        "16.19"
+      ],
+      "srcEn": "/figs/ch16/fig-16-19.png",
+      "srcVi": "/figs-vi/ch16/fig-16-19.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 16.19 The Type object allows requirements to be met.",
+      "captionVi": "Hình 16.19 Object Type cho phép đáp ứng các yêu cầu.",
+      "sha256En": "93765f31f159484884319b401fc07edca08dbcd41ed4c147906bb1c92546191e",
+      "sha256Vi": "93765f31f159484884319b401fc07edca08dbcd41ed4c147906bb1c92546191e"
+    },
+    "fig-16-20": {
+      "id": "fig-16-20",
+      "chapter": "ch16",
+      "pageUrl": "/ch16/knowledge-level",
+      "figCodes": [
+        "16.20"
+      ],
+      "srcEn": "/figs/ch16/fig-16-20.png",
+      "srcVi": "/figs-vi/ch16/fig-16-20.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 16.20 Each Employee Type is assigned a Retirement Plan.",
+      "captionVi": "Hình 16.20 Mỗi Loại Nhân viên được gán một Kế hoạch Hưu trí.",
+      "sha256En": "d16f44023fcbb9e0f704f0064fb104b5a7943c416476b2fb9cad2290e406ce9d",
+      "sha256Vi": "d16f44023fcbb9e0f704f0064fb104b5a7943c416476b2fb9cad2290e406ce9d"
+    },
+    "fig-16-22": {
+      "id": "fig-16-22",
+      "chapter": "ch16",
+      "pageUrl": "/ch16/knowledge-level",
+      "figCodes": [
+        "16.22"
+      ],
+      "srcEn": "/figs/ch16/fig-16-22.png",
+      "srcVi": "/figs-vi/ch16/fig-16-22.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 16.22 Payroll is now explicit, distinct from Employee Type.",
+      "captionVi": "Hình 16.22 Bảng lương giờ là tường minh, tách biệt khỏi Loại Nhân viên.",
+      "sha256En": "0264190c2d80f533daca8c363b9989958539445a589c51093b8b2a6a10d0fc12",
+      "sha256Vi": "0264190c2d80f533daca8c363b9989958539445a589c51093b8b2a6a10d0fc12"
+    },
+    "fig-16-23": {
+      "id": "fig-16-23",
+      "chapter": "ch16",
+      "pageUrl": "/ch16/knowledge-level",
+      "figCodes": [
+        "16.23"
+      ],
+      "srcEn": "/figs/ch16/fig-16-23.png",
+      "srcVi": "/figs-vi/ch16/fig-16-23.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 16.23 Each Employee Type now has a Retirement Plan and a Payroll.",
+      "captionVi": "Hình 16.23 Mỗi Loại Nhân viên giờ có một Kế hoạch Hưu trí và một Bảng lương.",
+      "sha256En": "983e18eef45c613028da03755b3b3b27e139dc382108f61230398db01746c217",
+      "sha256Vi": "983e18eef45c613028da03755b3b3b27e139dc382108f61230398db01746c217"
+    },
+    "fig-16-24": {
+      "id": "fig-16-24",
+      "chapter": "ch16",
+      "pageUrl": "/ch16/pluggable-component-framework",
+      "figCodes": [
+        "16.24"
+      ],
+      "srcEn": "/figs/ch16/fig-16-24.png",
+      "srcVi": "/figs-vi/ch16/fig-16-24.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 16.24 A highly simplified subset of the CIM interfaces, with sample implementations",
+      "captionVi": "Hình 16.24 Một tập con đơn giản hóa cao của các interface CIM, với các triển khai mẫu",
+      "sha256En": "1c87f00bc3bf393fd625986dfa2c13d53cca175791f0f8d77effb436e5656757",
+      "sha256Vi": "1c87f00bc3bf393fd625986dfa2c13d53cca175791f0f8d77effb436e5656757"
+    },
+    "fig-16-25": {
+      "id": "fig-16-25",
+      "chapter": "ch16",
+      "pageUrl": "/ch16/pluggable-component-framework",
+      "figCodes": [
+        "16.25"
+      ],
+      "srcEn": "/figs/ch16/fig-16-25.png",
+      "srcVi": "/figs-vi/ch16/fig-16-25.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 16.25 The user places a lot in the next machine and logs the move into the computer.",
+      "captionVi": "Hình 16.25 Người dùng đặt một lot vào máy tiếp theo và ghi lại việc di chuyển vào máy tính.",
+      "sha256En": "ea882de31af0d40e3c6417a000ad42036ec2da84cc53eb7db31fec7285b7ac85",
+      "sha256Vi": "ea882de31af0d40e3c6417a000ad42036ec2da84cc53eb7db31fec7285b7ac85"
+    },
+    "fig-16-2": {
+      "id": "fig-16-2",
+      "chapter": "ch16",
+      "pageUrl": "/ch16/responsibility-layers",
+      "figCodes": [
+        "16.2"
+      ],
+      "srcEn": "/figs/ch16/fig-16-2.png",
+      "srcVi": "/figs-vi/ch16/fig-16-2.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 16.2 Ad hoc layering: What are these packages about?",
+      "captionVi": "Hình 16.2 Phân lớp tùy tiện: Những package này nói về điều gì?",
+      "sha256En": "a09ee0086d16e4724380fd341101f5bd047504aea9fea684171f1a8aa00f1e95",
+      "sha256Vi": "a09ee0086d16e4724380fd341101f5bd047504aea9fea684171f1a8aa00f1e95"
+    },
+    "fig-16-5": {
+      "id": "fig-16-5",
+      "chapter": "ch16",
+      "pageUrl": "/ch16/responsibility-layers",
+      "figCodes": [
+        "16.5"
+      ],
+      "srcEn": "/figs/ch16/fig-16-5.png",
+      "srcVi": "/figs-vi/ch16/fig-16-5.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 16.5",
+      "captionVi": "Hình 16.5 Một truy vấn thay thế quan hệ hai chiều vi phạm việc phân lớp.",
+      "sha256En": "388b45956fa29415cbb29379eaf2b4959fa16a4147ede3291a0c3ab6eed42da3",
+      "sha256Vi": "388b45956fa29415cbb29379eaf2b4959fa16a4147ede3291a0c3ab6eed42da3"
+    },
+    "fig-16-4": {
+      "id": "fig-16-4",
+      "chapter": "ch16",
+      "pageUrl": "/ch16/responsibility-layers",
+      "figCodes": [
+        "16.4"
+      ],
+      "srcEn": "/figs/ch16/fig-16-4.png",
+      "srcVi": "/figs-vi/ch16/fig-16-4.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 16.4 Using the model to route a cargo during booking",
+      "captionVi": "Hình 16.4 Sử dụng model để định tuyến hàng hóa trong quá trình đặt chỗ",
+      "sha256En": "1babd4abec14bd95b13e075f4c4c8d49ba6fd415648d7f29df1edb3c9f734228",
+      "sha256Vi": "1babd4abec14bd95b13e075f4c4c8d49ba6fd415648d7f29df1edb3c9f734228"
+    },
+    "fig-16-7": {
+      "id": "fig-16-7",
+      "chapter": "ch16",
+      "pageUrl": "/ch16/responsibility-layers",
+      "figCodes": [
+        "16.7"
+      ],
+      "srcEn": "/figs/ch16/fig-16-7.png",
+      "srcVi": "/figs-vi/ch16/fig-16-7.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 16.7 Refactoring the model to conform to the new layering structure",
+      "captionVi": "Hình 16.7 Tái cấu trúc model để phù hợp với cấu trúc phân lớp mới",
+      "sha256En": "fcf40d7360367bf9f7c197eb3c0a22aae763ca1f5671e1439ec5408363e78658",
+      "sha256Vi": "fcf40d7360367bf9f7c197eb3c0a22aae763ca1f5671e1439ec5408363e78658"
+    },
+    "fig-16-8": {
+      "id": "fig-16-8",
+      "chapter": "ch16",
+      "pageUrl": "/ch16/responsibility-layers",
+      "figCodes": [
+        "16.8"
+      ],
+      "srcEn": "/figs/ch16/fig-16-8.png",
+      "srcVi": "/figs-vi/ch16/fig-16-8.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 16.8 The restructured and refactored model",
+      "captionVi": "Hình 16.8 Model được tái cấu trúc và tổ chức lại",
+      "sha256En": "1d796e6838952db6ed7e2bd708cac23b0791943c6a0b3ebe9ba3a27d03aefb45",
+      "sha256Vi": "1d796e6838952db6ed7e2bd708cac23b0791943c6a0b3ebe9ba3a27d03aefb45"
+    },
+    "fig-16-9": {
+      "id": "fig-16-9",
+      "chapter": "ch16",
+      "pageUrl": "/ch16/responsibility-layers",
+      "figCodes": [
+        "16.9"
+      ],
+      "srcEn": "/figs/ch16/fig-16-9.png",
+      "srcVi": "/figs-vi/ch16/fig-16-9.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 16.9 A possible design for routing hazardous cargo",
+      "captionVi": "Hình 16.9 Một thiết kế khả thi để định tuyến hàng hóa nguy hiểm",
+      "sha256En": "4db2ead8272fd487332e105022a671df6696bc6ef5c855c7f44aa3edcf00c395",
+      "sha256Vi": "4db2ead8272fd487332e105022a671df6696bc6ef5c855c7f44aa3edcf00c395"
+    },
+    "fig-16-10": {
+      "id": "fig-16-10",
+      "chapter": "ch16",
+      "pageUrl": "/ch16/responsibility-layers",
+      "figCodes": [
+        "16.10"
+      ],
+      "srcEn": "/figs/ch16/fig-16-10.png",
+      "srcVi": "/figs-vi/ch16/fig-16-10.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 16.10",
+      "captionVi": "Hình 16.10 Sơ đồ tương tác cho việc định tuyến hàng hóa nguy hiểm",
+      "sha256En": "0a6a7e564777f36e32ddafb36c39a0dcad7459b2cc661a5a56c777a6b22a417d",
+      "sha256Vi": "0a6a7e564777f36e32ddafb36c39a0dcad7459b2cc661a5a56c777a6b22a417d"
+    },
+    "fig-16-12": {
+      "id": "fig-16-12",
+      "chapter": "ch16",
+      "pageUrl": "/ch16/responsibility-layers",
+      "figCodes": [
+        "16.12"
+      ],
+      "srcEn": "/figs/ch16/fig-16-12.png",
+      "srcVi": "/figs-vi/ch16/fig-16-12.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 16.12",
+      "captionVi": "Hình 16.12 Tương tác điển hình trong hệ thống phân lớp",
+      "sha256En": "0799906ce80a4625f9bb8627b2e309ca65c0b85949b48b230364b04a693c7864",
+      "sha256Vi": "0799906ce80a4625f9bb8627b2e309ca65c0b85949b48b230364b04a693c7864"
+    },
+    "fig-17-1": {
+      "id": "fig-17-1",
+      "chapter": "ch17",
+      "pageUrl": "/ch17/combining-large-scale-structures-and-bounded-contexts",
+      "figCodes": [
+        "17.1"
+      ],
+      "srcEn": "/figs/ch17/fig-17-1.png",
+      "srcVi": "/figs-vi/ch17/fig-17-1.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 17.1",
+      "captionVi": "Hình 17.1",
+      "sha256En": "d7848c2672383c0c692592df7523ad7128530d728d25d143daf271e67e5dd37e",
+      "sha256Vi": "d7848c2672383c0c692592df7523ad7128530d728d25d143daf271e67e5dd37e"
+    },
+    "fig-17-2": {
+      "id": "fig-17-2",
+      "chapter": "ch17",
+      "pageUrl": "/ch17/combining-large-scale-structures-and-bounded-contexts",
+      "figCodes": [
+        "17.2"
+      ],
+      "srcEn": "/figs/ch17/fig-17-2.png",
+      "srcVi": "/figs-vi/ch17/fig-17-2.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 17.2 Structuring a model within a single BOUNDED CONTEXT",
+      "captionVi": "Hình 17.2 Sắp xếp một model trong một BOUNDED CONTEXT duy nhất",
+      "sha256En": "08afdaf0f8cbe2e65cfd670113fb27202b0f3a93175f13564b1b8528cc22b2b7",
+      "sha256Vi": "08afdaf0f8cbe2e65cfd670113fb27202b0f3a93175f13564b1b8528cc22b2b7"
+    },
+    "fig-17-3": {
+      "id": "fig-17-3",
+      "chapter": "ch17",
+      "pageUrl": "/ch17/combining-large-scale-structures-and-bounded-contexts",
+      "figCodes": [
+        "17.3"
+      ],
+      "srcEn": "/figs/ch17/fig-17-3.png",
+      "srcVi": "/figs-vi/ch17/fig-17-3.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 17.3 Structure imposed on the relationships of components of distinct BOUNDED CONTEXTS",
+      "captionVi": "Hình 17.3 Cấu trúc áp lên quan hệ giữa các component của những BOUNDED CONTEXT khác nhau",
+      "sha256En": "1d170f73a391211d8a46e6eb0b9e251fdb98e72cd689170cf3cb7b9a47f70564",
+      "sha256Vi": "1d170f73a391211d8a46e6eb0b9e251fdb98e72cd689170cf3cb7b9a47f70564"
+    },
+    "fig-17-4": {
+      "id": "fig-17-4",
+      "chapter": "ch17",
+      "pageUrl": "/ch17/combining-large-scale-structures-and-bounded-contexts",
+      "figCodes": [
+        "17.4"
+      ],
+      "srcEn": "/figs/ch17/fig-17-4.png",
+      "srcVi": "/figs-vi/ch17/fig-17-4.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 17.4 A structure that allows some components to span layers",
+      "captionVi": "Hình 17.4 Một cấu trúc cho phép một số component xuyên tầng",
+      "sha256En": "b8b550c61ad0b082070a82b2e136a6a4fefe1c7b90e3b7fc5fe1d66995da2910",
+      "sha256Vi": "b8b550c61ad0b082070a82b2e136a6a4fefe1c7b90e3b7fc5fe1d66995da2910"
+    },
+    "fig-17-5": {
+      "id": "fig-17-5",
+      "chapter": "ch17",
+      "pageUrl": "/ch17/combining-large-scale-structures-and-bounded-contexts",
+      "figCodes": [
+        "17.5"
+      ],
+      "srcEn": "/figs/ch17/fig-17-5.png",
+      "srcVi": "/figs-vi/ch17/fig-17-5.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 17.5 The same structure applied within a CONTEXT and across the CONTEXT",
+      "captionVi": "Hình 17.5 Cùng một cấu trúc áp trong một CONTEXT và xuyên qua CONTEXT",
+      "sha256En": "341a5c3b57a31c15e984b783c582c0a42f7c9ec93d0b279e2482445c8702cc89",
+      "sha256Vi": "341a5c3b57a31c15e984b783c582c0a42f7c9ec93d0b279e2482445c8702cc89"
+    },
+    "fig-17-6": {
+      "id": "fig-17-6",
+      "chapter": "ch17",
+      "pageUrl": "/ch17/combining-large-scale-structures-and-distillation",
+      "figCodes": [
+        "17.6"
+      ],
+      "srcEn": "/figs/ch17/fig-17-6.png",
+      "srcVi": "/figs-vi/ch17/fig-17-6.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 17.6",
+      "captionVi": "Hình 17.6",
+      "sha256En": "9886e1fdd3db1d8f7880ce9f05567ed80fc175718124714159ab3dfccaf58988",
+      "sha256Vi": "9886e1fdd3db1d8f7880ce9f05567ed80fc175718124714159ab3dfccaf58988"
+    }
+  }
+}

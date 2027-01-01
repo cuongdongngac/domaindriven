@@ -1,0 +1,27 @@
+{
+  "name": "Domain-Driven Design — Song ngữ Anh–Việt",
+  "short_name": "DDD Book",
+  "description": "Tackling Complexity in the Heart of Software — Eric Evans · Học song ngữ Anh–Việt",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0d7a5f",
+  "icons": [
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "/icons/maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
