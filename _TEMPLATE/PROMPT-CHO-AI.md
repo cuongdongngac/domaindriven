@@ -1,4 +1,4 @@
-# PROMPT CHO AI — Khởi động dự án web sách song ngữ Anh–Việt
+# PROMPT CHO AI — Khởi động dự án web sách song ngữ
 
 > Đọc file này từ đầu đến cuối trước khi làm bất cứ việc gì. Toàn bộ kiến trúc, quy trình
 > và quy chuẩn đã được thiết kế sẵn — AI chỉ cần làm đúng theo thứ tự, không tự sáng tác thêm.
@@ -7,12 +7,14 @@
 
 ## Bối cảnh dự án
 
-Khung này xây một **website sách song ngữ Anh–Việt** bằng VitePress. Nguồn nội dung là:
+Khung này xây một **website sách song ngữ** (ngôn ngữ gốc + Tiếng Việt) bằng VitePress. Nguồn nội dung là:
 - **`source/<ten-sach>.md`** — file Markdown do **docling** sinh ra từ PDF gốc
 - **`source/images/`** — thư mục ảnh đi kèm do docling trích xuất
 
 Mục tiêu: chuyển toàn bộ nội dung thành các trang `.md` trong `site/chXX/`, mỗi trang có đủ
-cột EN/VI trong các khối `<Parallel>`, ảnh đúng chuẩn, build xanh 100%.
+cột ngôn ngữ gốc (`#en`) và Tiếng Việt (`#vi`) trong các khối `<Parallel>`, ảnh đúng chuẩn, build xanh 100%.
+
+**Triết lý quy trình:** Hoàn thiện toàn bộ nội dung ngôn ngữ gốc (`#en`) và kiểm tra build xanh trước. Dịch sang Tiếng Việt là bước sau cùng, làm từng chương sau khi cột `#en` của chương đó đã ổn định.
 
 ---
 
@@ -61,19 +63,49 @@ Lệnh này sẽ:
 2. Tách từng chương vào `_work/chapters/chXX.md`
 3. Copy và đổi tên ảnh vào `site/public/figs/chXX/`
 
-### Bước 6 — Tạo các trang `.md` trong `site/chXX/`
+### Bước 6 — Tạo các trang `.md` trong `site/chXX/` — chỉ điền ngôn ngữ gốc trước
 Với mỗi chương, đọc `_work/chapters/chXX.md` rồi tạo các file `site/chXX/<slug>.md`
-theo mẫu trong `MAU-TRANG-SACH.md`. Nguyên tắc:
-- 1 tiểu mục = 1 file, dài khoảng 5–15 trang sách gốc
-- Mỗi đoạn văn = 1 khối `<Parallel>` với `<template #en>` và `<template #vi>`
-- Ảnh đặt trong `<figure id="fig-X-Y" data-figs="X.Y">` ngay sau đoạn đề cập
-- Caption 2 dòng: `<strong>Fig. X.Y</strong> EN text.<br><strong>Hình X.Y</strong> VI text.`
-- Tham chiếu hình trong bài bọc bằng `<FigRef figs="X.Y">...</FigRef>`
+theo mẫu trong `MAU-TRANG-SACH.md`. Ở bước này **chỉ điền `<template #en>`** (hoặc ngôn ngữ gốc
+nếu sách không phải tiếng Anh); slot `<template #vi>` để placeholder `<!-- vi-pending -->`.
 
-### Bước 7 — Dịch nội dung
-Với mỗi slot `<!-- vi-pending -->` chưa dịch:
+Nguyên tắc:
+- 1 tiểu mục = 1 file, dài khoảng 5–15 trang sách gốc
+- Mỗi đoạn văn = 1 khối `<Parallel>`:
+  ```
+  <Parallel>
+  <template #en>
+
+  {{nội dung ngôn ngữ gốc, sạch, đã nối từ gạch nối xuống dòng}}
+
+  </template>
+  <template #vi>
+
+  <!-- vi-pending -->
+
+  </template>
+  </Parallel>
+  ```
+- `<BiHeading>`: điền `en` đầy đủ, để `vi` là `<!-- vi-pending -->` tạm thời
+- Caption figure: điền dòng ngôn ngữ gốc, dòng Tiếng Việt ghi `*(chưa dịch)*` tạm
+- Tham chiếu hình trong bài bọc bằng `<FigRef figs="X.Y">...</FigRef>`
+- Ảnh đặt trong `<figure id="fig-X-Y" data-figs="X.Y">` ngay sau đoạn đề cập
+
+### Bước 7 — Kiểm tra build xanh toàn bộ ngôn ngữ gốc
+Sau khi tạo xong **tất cả các chương**, chạy:
+```powershell
+npm run check
+```
+Phải xanh 100% trước khi bắt đầu dịch. Sửa hết lỗi ở đây — đừng mang lỗi sang giai đoạn dịch.
+Lỗi thường gặp:
+- `Parallel Slots Mismatch`: thiếu hoặc thừa `<template #en>` / `<template #vi>`
+- `FigRef Unknown`: mã hình trong `<FigRef figs="...">` chưa có trong `figs.json` — chạy `sync-figs` trước
+- `Image Missing`: ảnh chưa được copy vào `site/public/figs/chXX/`
+
+### Bước 8 — Dịch sang Tiếng Việt (từng chương, sau khi Bước 7 xanh)
+Với mỗi chương, dịch từng trang theo thứ tự đọc. Với mỗi slot `<!-- vi-pending -->`:
 1. Viết `_work/translations/chXX-<slug>.json` theo schema của `fill-pending.mjs`
 2. Chạy: `node _tools/fill-pending.mjs site/chXX/<slug>.md _work/translations/chXX-<slug>.json`
+3. Chạy `npm run check` sau mỗi chương — phải xanh trước khi sang chương tiếp theo
 
 Schema JSON:
 ```json
@@ -85,14 +117,11 @@ Schema JSON:
 }
 ```
 
-### Bước 8 — Kiểm tra cuối chương
-```powershell
-npm run check
-```
-Phải xanh 100% trước khi chuyển sang chương tiếp theo. Lỗi thường gặp:
-- `Parallel Slots Mismatch`: thiếu hoặc thừa `<template #en>` / `<template #vi>`
-- `FigRef Unknown`: mã hình trong `<FigRef figs="...">` chưa có trong `figs.json` — chạy `sync-figs` trước
-- `Image Missing`: ảnh chưa được copy vào `site/public/figs/chXX/`
+Quy tắc dịch:
+- Thuật ngữ kỹ thuật lõi: giữ nguyên tiếng Anh, mở ngoặc lần đầu: *khái niệm (term)*
+- Động từ, cấu trúc câu, danh từ phổ thông: Việt hóa tự nhiên
+- Giá trị prop `vi` của `<BiHeading>` không được chứa dấu ngoặc kép `"` hay `<`
+- Xem thêm quy tắc chi tiết trong `translate.md` (nếu có)
 
 ---
 
@@ -103,14 +132,27 @@ Phải xanh 100% trước khi chuyển sang chương tiếp theo. Lỗi thườn
 3. Chuỗi frontmatter có dấu `:` phải đặt trong ngoặc kép: `description: "Chương 1: ..."`.
 4. Tên `<BiHeading anchor="...">` phải khớp với `link` trong sidebar config.
 5. Code dùng chung 2 cột: đặt 1 khối duy nhất sau `<CodeCaption en="..." vi="..." />`, không lặp trong `<Parallel>`.
-6. Thuật ngữ tiếng Anh quan trọng: giữ nguyên trong ngoặc đơn lần đầu xuất hiện.
-7. Giá trị prop `vi`/`en` của `<BiHeading>` không được chứa dấu ngoặc kép `"` hay `<`.
-8. Sau mỗi thay đổi lớn: chạy `npm run check`.
+6. Giá trị prop `vi`/`en` của `<BiHeading>` không được chứa dấu ngoặc kép `"` hay `<`.
+7. Sau mỗi thay đổi lớn: chạy `npm run check`.
 
 ---
 
-## Việt hóa ảnh (làm sau khi dịch xong toàn bộ)
+## Thứ tự ưu tiên tổng thể
+
+```
+Bước 0–5   Cấu hình & chuẩn bị nguồn
+Bước 6     Tạo tất cả trang — điền #en đầy đủ, #vi để <!-- vi-pending -->
+Bước 7     npm run check → xanh 100% trên toàn bộ cột ngôn ngữ gốc
+Bước 8     Dịch sang Tiếng Việt từng chương, check xanh sau mỗi chương
+Bước 9     Việt hóa ảnh (tùy chọn, làm sau cùng)
+```
+
+Không bắt đầu Bước 8 khi Bước 7 chưa xanh. Không bắt đầu Bước 9 khi Bước 8 chưa xong.
+
+---
+
+## Việt hóa ảnh — Bước 9 (làm sau khi dịch xong toàn bộ)
 
 1. Mở `FIG_CATALOG.csv` (Excel), lọc `VI_Status = pending`.
 2. Ghi đè ảnh đã Việt hóa vào đúng tên file trong `site/public/figs-vi/chXX/`.
-3. Chạy `npm run sync-figs` — trạng thái tự đổi sang `localized`.
+3. Chạy `npm run sync-figs` — trạng thái tự đổi sang `localized`, không cần sửa Markdown.
