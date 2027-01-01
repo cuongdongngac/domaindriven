@@ -1,0 +1,13 @@
+# Cloudflare Pages — cấu hình build
+# Tài liệu: https://developers.cloudflare.com/pages/configuration/wrangler-configuration/
+#
+# Nếu deploy qua Cloudflare Dashboard thì điền:
+#   Framework preset : None
+#   Build command    : npm install && npm run build
+#   Build output dir : .vitepress/dist
+#   Root directory   : site
+#   Node version     : 20
+
+name = "{{CLOUDFLARE_PROJECT_NAME}}"
+compatibility_date = "2024-01-01"
+pages_build_output_dir = "site/.vitepress/dist"

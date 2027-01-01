@@ -1,0 +1,15 @@
+[
+  {
+    "_comment": "Danh sách chương dùng cho ChapterNav.vue — điền đủ mọi chương.",
+    "id": "ch00",
+    "labelVi": "Mở đầu",
+    "labelEn": "Front Matter",
+    "path": "/ch00/{{slug-trang-dau-chuong}}"
+  },
+  {
+    "id": "ch01",
+    "labelVi": "Chương 1 · {{Tên tiếng Việt}}",
+    "labelEn": "Chapter 1 · {{English Title}}",
+    "path": "/ch01/chapter-intro"
+  }
+]
